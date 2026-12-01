@@ -292,7 +292,7 @@ Usage: #definition
 * item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_COMPLICATIONS_PRECISION"
 * item[=].item[=].item[=].text = "Complication : précisez"
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = ""CMSO_CLINIQUE_COMPLICATIONS"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_CLINIQUE_COMPLICATIONS"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://hl7.org/fhir/sid/icd-10#B05.8 "Rougeole avec autres complications"
 
@@ -391,7 +391,7 @@ Usage: #definition
 * item[=].item[=].text = "RT-PCR : Salive"
 * item[=].item[=].type = #group
 // infobulle
-* item[=].item[=].item[+].linkId = CMSO_BIO_RG_RTPCR_SALIVE_DEFINITION"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE_DEFINITION"
 * item[=].item[=].item[=].text = "Prélèvement à privilégier : recueil du liquide buccal sur Kit salivaire (Oracol©)."
 * item[=].item[=].item[=].type = #display
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
@@ -513,7 +513,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = CMSO_BIO_RG_ENVOI_CNR"
+* item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_CNR"
 * item[=].item[=].text = "Envoi de prélèvements au CNR"
 * item[=].item[=].type = #group
 
@@ -636,7 +636,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = CMSO_EXPO_ADMIN_VACCIN_ROR"
+* item[=].item[+].linkId = "CMSO_EXPO_ADMIN_VACCIN_ROR"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Administration dans les 72 heures suivant le 1er contact du vaccin ROR aux personnes contact"
@@ -955,7 +955,7 @@ Usage: #definition
 * item[=].item[=].text = "N° FINESS du laboratoire"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = CETAB_BIOLOGISTE_PS"
+* item[=].item[+].linkId = "CETAB_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/representedOrganization/name"
 * item[=].item[=].text = "Nom du laboratoire"
