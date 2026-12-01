@@ -41,7 +41,7 @@ Usage: #definition
 * item[=].text = "Patient"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "patient-nom"
+* item[=].item[+].linkId = "CEXPOSE_NOM"
 * item[=].item[=].text = "Nom"
 // code LOINC à vérifier par Melissa
 * item[=].item[=].code[+] = http://loinc.org#45394-4 "Nom du patient"
@@ -50,7 +50,7 @@ Usage: #definition
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/name/family"
 
-* item[=].item[+].linkId = "patient-prenom"
+* item[=].item[+].linkId = "CEXPOSE_PRENOM"
 * item[=].item[=].text = "Prénom"
 // code LOINC à vérifier par Melissa
 * item[=].item[=].code[+] = http://loinc.org#45392-8 "Prénom du patient"
@@ -59,7 +59,7 @@ Usage: #definition
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/name/given"
 
-* item[=].item[+].linkId = "patient-date-naissance"
+* item[=].item[+].linkId = "CEXPOSE_DATE_NAISSANCE_PS"
 * item[=].item[=].text = "Date de naissance"
 // code LOINC à vérifier par Melissa
 * item[=].item[=].code[+] = http://loinc.org#21112-8 "Date de naissance"
@@ -68,21 +68,21 @@ Usage: #definition
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/birthTime/@value"
 
-* item[=].item[+].linkId = "patient-telephone"
+* item[=].item[+].linkId = "CEXPOSE_TELEPHONE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/telecom[starts-with(@value,'tel:')]/@value"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].code[+] = http://loinc.org#42077-8 "Numéro de téléphone du patient"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "patient-courriel"
+* item[=].item[+].linkId = "CEXPOSE_MAIL_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/telecom[starts-with(@value,'mailto:')]/@value"
 * item[=].item[=].text = "Courriel"
 * item[=].item[=].code[+] = http://loinc.org#76458-9 "Adresse mail du patient"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "patient-sexe"
+* item[=].item[+].linkId = "CEXPOSE_SEXE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/administrativeGenderCode/@code"
 * item[=].item[=].text = "Sexe"
@@ -93,28 +93,28 @@ Usage: #definition
 
 // PSIG a un référentiel des codes postaux / communes 
 // Peut-on l'utiliser ? le déclarant saisi le code postal ou la commune et sélectionne dans la liste proposée. En sortie, il faudrait qu'on ait 2 zones séparées (code postal + commune)
-* item[=].item[+].linkId = "patient-code-postal"
+* item[=].item[+].linkId = "CEXPOSE_CODEPOST"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/addr"
 * item[=].item[=].text = "Code postal du domicile"
 * item[=].item[=].type = #string
 * item[=].item[=].required = true
 
-* item[=].item[+].linkId = "patient-commune"
+* item[=].item[+].linkId = "CEXPOSE_COMMUNE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/addr"
 * item[=].item[=].text = "Commune"
 * item[=].item[=].type = #string
 * item[=].item[=].required = true
 
-* item[=].item[+].linkId = "patient-pays"
+* item[=].item[+].linkId = "CEXPOSE_PAYS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/addr"
 * item[=].item[=].text = "Pays (si patient résidant à l'étranger)"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis"
 
-* item[=].item[+].linkId = "patient-informe"
+* item[=].item[+].linkId = "CEXPOSE_INFORME"
 * item[=].item[=].text = "Le patient (ou le tiers) est-il informé du diagnostic ?"
 * item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#MED-1337 "Le patient (ou le tiers) est-il informé du diagnostic ?"
 * item[=].item[=].required = true
@@ -123,7 +123,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[=].item[+].linkId = "patient-peut-repondre"
+* item[=].item[+].linkId = "CEXPOSE_PEUT-REPONDRE"
 * item[=].item[=].text = "L'état clinique du patient lui permet-il de répondre à l'investigation ?"
 * item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#MED-1338 "L'état clinique du patient lui permet-il de répondre à l'investigation ?"
 * item[=].item[=].required = true
@@ -132,135 +132,140 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[+].linkId = "representant-legal"
+* item[+].linkId = "CREPLEGAL"
 * item[=].text = "Représentant légal (obligatoire pour les mineurs)"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "representant-legal-nom"
+* item[=].item[+].linkId = "CREPLEGAL_QUALITE_PS"
+* item[=].item[=].text = "Qualité"
+* item[=].item[=].type = #choice
+* item[=].item[=].answerValueSet = "https://mos.esante.gouv.fr/NOS/JDV_J11-RelationPatient-CISIS/FHIR/JDV-J11-RelationPatient-CISIS"
+
+* item[=].item[+].linkId = "CREPLEGAL_NOM_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/guardian/guardianPerson/name/family"
 * item[=].item[=].text = "Nom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "representant-legal-prenom"
+* item[=].item[+].linkId = "CREPLEGAL_PRENOM_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/guardian/guardianPerson/name/given"
 * item[=].item[=].text = "Prénom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "representant-legal-telephone"
+* item[=].item[+].linkId = "CREPLEGAL_TELEPHONE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/guardian/telecom[starts-with(@value,'tel:')]/@value"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "representant-legal-courriel"
+* item[=].item[+].linkId = "CREPLEGAL_MAIL_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/guardian/telecom[starts-with(@value,'mailto:')]/@value"
 * item[=].item[=].text = "Courriel"
 * item[=].item[=].type = #string
 
-* item[+].linkId = "personne-de-confiance"
+* item[+].linkId = "CCONTACTTIERS"
 * item[=].text = "Personne de confiance (si l'état clinique du patient ne lui permet pas de répondre à l'investigation de l'ARS)"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "personne-de-confiance-qualite"
+* item[=].item[+].linkId = "CCONTACTTIERS_QUALITE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/informant/relatedEntity[@classCode='ECON']/code/@code"
 * item[=].item[=].text = "Qualité"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerValueSet = "https://mos.esante.gouv.fr/NOS/JDV_J11-RelationPatient-CISIS/FHIR/JDV-J11-RelationPatient-CISIS"
 
-* item[=].item[+].linkId = "personne-de-confiance-nom"
+* item[=].item[+].linkId = "CCONTACTTIERS_NOM_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/informant/relatedEntity[@classCode='ECON']/relatedPerson/name/family"
 * item[=].item[=].text = "Nom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "personne-de-confiance-prenom"
+* item[=].item[+].linkId = "CCONTACTTIERS_PRENOM_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/informant/relatedEntity[@classCode='ECON']/relatedPerson/name/given"
 * item[=].item[=].text = "Prénom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "personne-de-confiance-telephone"
+* item[=].item[+].linkId = "CCONTACTTIERS_TELEPHONE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/informant/relatedEntity[@classCode='ECON']/telecom[starts-with(@value,'tel:')]/@value"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "personne-de-confiance-courriel"
+* item[=].item[+].linkId = "CCONTACTTIERS_MAIL_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/informant/relatedEntity[@classCode='ECON']/telecom[starts-with(@value,'mailto:')]/@value"
 * item[=].item[=].text = "Courriel"
 * item[=].item[=].type = #string
 
 
-* item[+].linkId = "clinique"
+* item[+].linkId = "CMSO_CLINIQUE"
 * item[=].text = "Clinique"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "debut-eruption"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_DATE_ERUPTION"
 * item[=].item[=].text = "Date de début de l'éruption"
 * item[=].item[=].required = true
 * item[=].item[=].type = #date
 // code LOINC à vérifier avec Melissa.
 * item[=].item[=].code[+] = http://loinc.org#81268-5 "Date de début de l'éruption"
 
-* item[=].item[+].linkId = "fievre"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_FIEVRE"
 * item[=].item[=].text = "Fièvre > 38,5° C"
 * item[=].item[=].code[+] = http://hl7.org/fhir/sid/icd-10#R50.9 "Fièvre, sans précision"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "exantheme"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_EXANT_MACULO-PAP"
 * item[=].item[=].text = "Exanthème maculo papuleux"
 * item[=].item[=].code[+] = http://snomed.info/sct#247471006 "éruption maculopapuleuse"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-// il ne faudrait faire apparaître cette question si réponse oui à la question précédente "Exanthème maculo papuleux"
-* item[=].item[=].item[+].linkId = "exantheme-generalise"
+// il ne faudrait faire apparaître cette question si réponse oui à la question précédente "CMSO_CLINIQUE_EXANT_MACULO-PAP"
+* item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_EXANT_GEN"
 * item[=].item[=].item[=].text = "Exanthème maculo papuleux généralisé"
 * item[=].item[=].item[=].code[+] = http://snomed.info/sct#725119006 "éruption cutanée généralisée"
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].item[=].enableWhen[+].question = "exantheme"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_CLINIQUE_EXANT_MACULO-PAP"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = "toux"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_TOUX"
 * item[=].item[=].text = "Toux"
 * item[=].item[=].code[+] = http://hl7.org/fhir/sid/icd-10#R05 "Toux"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "conjonctivite"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_CONJONCTIVITE"
 * item[=].item[=].text = "Conjonctivite"
 * item[=].item[=].code[+] = http://hl7.org/fhir/sid/icd-10#H10.9 "Conjonctivite, sans précision"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "coryza"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_CORYZA"
 * item[=].item[=].text = "Coryza"
 * item[=].item[=].code[+] = http://hl7.org/fhir/sid/icd-10#J00 "Rhinopharyngite aigüe [rhume banal]"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "koplik"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_SIGNE_KOPLIK"
 * item[=].item[=].text = "Signe de Köplik"
 * item[=].item[=].code[+] = http://snomed.info/sct#271667004 "signes de Koplik"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "facteurs-risque"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_FACTEURS_RISQUE"
 * item[=].item[=].text = "Facteurs de risque"
 * item[=].item[=].code[+] = http://loinc.org#46467-7 "Facteurs de risque"
 * item[=].item[=].repeats = true
@@ -268,30 +273,30 @@ Usage: #definition
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-facteur-risque-rougeole-cisis"
 
 // il ne faut faire apparaître cette question que si réponse "GEN-092.01.27" (Autre facteur de risque) dans la question précédente "facteurs de risque"
-* item[=].item[=].item[+].linkId = "facteurs-risque-autre"
+* item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_FACTEURS_RISQUE_PRECISION"
 * item[=].item[=].item[=].text = "Facteur de risque : précisez"
 // trouver un code ?
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "facteurs-risque"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_CLINIQUE_FACTEURS_RISQUE"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-092.01.27 "Autre facteur de risque"
 
-* item[=].item[+].linkId = "complications"
+* item[=].item[+].linkId = "CMSO_CLINIQUE_COMPLICATIONS"
 * item[=].item[=].text = "Complications"
 * item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#MED-1339 "Complication"
 * item[=].item[=].type = #choice
 * item[=].item[=].repeats = true
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-complication-rougeole-cisis"
 
-// si je sélectionne "B05.8" (Rougeole avec autres complications) dans la question précédente "gravite-complications" alors je dois pouvoir saisir un texte libre pour préciser
-* item[=].item[=].item[+].linkId = "complications-autre"
+// si je sélectionne "B05.8" (Rougeole avec autres complications) dans la question précédente "CMSO_CLINIQUE_FACTEURS_RISQUE" alors je dois pouvoir saisir un texte libre pour préciser
+* item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_COMPLICATIONS_PRECISION"
 * item[=].item[=].item[=].text = "Complication : précisez"
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "complications"
+* item[=].item[=].item[=].enableWhen[+].question = ""CMSO_CLINIQUE_COMPLICATIONS"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://hl7.org/fhir/sid/icd-10#B05.8 "Rougeole avec autres complications"
 
-* item[=].item[+].linkId = "hospitalisation"
+* item[=].item[+].linkId = "CMSO_EVOLUTION_HOSPITALISATION"
 * item[=].item[=].text = "Hospitalisation"
 * item[=].item[=].type = #choice
 // code LOINC à vérifier avec Melissa
@@ -299,38 +304,38 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[=].item[+].linkId = "hospitalisation-date"
+* item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_HOSPITALISATION_DATE"
 * item[=].item[=].item[=].text = "Date d'hospitalisation"
 * item[=].item[=].item[=].code[+] = http://loinc.org#8656-1 "Date d'admission à l'hôpital"
 * item[=].item[=].item[=].type = #date
-* item[=].item[=].item[=].enableWhen[+].question = "hospitalisation"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EVOLUTION_HOSPITALISATION"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[=].item[+].linkId = "hospitalisation-lieu"
+* item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_HOSPITALISATION_ETAB"
 * item[=].item[=].item[=].text = "Lieu de l'hospitalisation"
 * item[=].item[=].item[=].code[+] = http://loinc.org#58237-9 "Nom de l'hôpital"
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "hospitalisation"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EVOLUTION_HOSPITALISATION"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = "reanimation"
+* item[=].item[+].linkId = "CMSO_EVOLUTION_REANIMATION"
 * item[=].item[=].text = "Réanimation"
 * item[=].item[=].code[+] = http://loinc.org#95420-6 "Admission en soin intensif pour la pathologie d'intérêt"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[=].item[+].linkId = "reanimation-date"
+* item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_REANIMATION_DATE"
 * item[=].item[=].item[=].text = "Date"
 * item[=].item[=].item[=].code[+] = http://loinc.org#95367-9 "Date d'admission en soin intensif"
 * item[=].item[=].item[=].type = #date
-* item[=].item[=].item[=].enableWhen[+].question = "reanimation"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EVOLUTION_REANIMATION"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = "statut-clinique-du-patient"
+* item[=].item[+].linkId = "CMSO_EVOLUTION_STATUT_CLINIQUE"
 * item[=].item[=].text = "Statut clinique du patient"
 // code LOINC à vérifier avec Melissa
 * item[=].item[=].code[+] = http://loinc.org#11323-3 "Statut clinique du patient"
@@ -338,12 +343,12 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evolution-rougeole-cisis"
 
-* item[=].item[=].item[+].linkId = "deces-date"
+* item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_DECES_DATE"
 * item[=].item[=].item[=].text = "Date du décès"
 // code LOINC à vérifier avec Melissa
 * item[=].item[=].item[=].code[+] = http://loinc.org#81954-0 "Date du décès [Date] Patient ; Numérique"
 * item[=].item[=].item[=].type = #date
-* item[=].item[=].item[=].enableWhen[+].question = "statut-clinique-du-patient"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EVOLUTION_STATUT_CLINIQUE"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#419620001 "décès"
 
@@ -351,30 +356,30 @@ Usage: #definition
 * item[=].text = "Biologie"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "confirmation-biologique"
+* item[=].item[+].linkId = "CMSO_BIO_DEMANDE_CONFIRM"
 * item[=].item[=].text = "Demande de confirmation biologique"
 * item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#MED-1360 "Demande de confirmation biologique"
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "rtpcr-oropharynx"
+* item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_ORO"
 * item[=].item[=].text = "RT-PCR : oro-pharynx"
 * item[=].item[=].type = #group
 // infobulle
-* item[=].item[=].item[+].linkId = "rtpcr-oropharynx-definition"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_ORO_DEFINITION"
 * item[=].item[=].item[=].text = "RT-PCR Oro-pharynx et autres échantillons de voies aériennes supérieures."
 * item[=].item[=].item[=].type = #display
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[=].item[=].item[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/questionnaire-item-control#help "Help-Button"
 
-* item[=].item[=].item[+].linkId = "rtpcr-oropharynx-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_ORO_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "rtpcr-oropharynx-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_ORO_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -382,23 +387,23 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "rtpcr-salive"
+* item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE"
 * item[=].item[=].text = "RT-PCR : Salive"
 * item[=].item[=].type = #group
 // infobulle
-* item[=].item[=].item[+].linkId = "rtpcr-salive-definition"
+* item[=].item[=].item[+].linkId = CMSO_BIO_RG_RTPCR_SALIVE_DEFINITION"
 * item[=].item[=].item[=].text = "Prélèvement à privilégier : recueil du liquide buccal sur Kit salivaire (Oracol©)."
 * item[=].item[=].item[=].type = #display
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[=].item[=].item[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/questionnaire-item-control#help "Help-Button"
 
-* item[=].item[=].item[+].linkId = "rtpcr-salive-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "rtpcr-salive-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -406,11 +411,11 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "rtpcr-autre"
+* item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE"
 * item[=].item[=].text = "RT-PCR : autre"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "rtpcr-autre-prelevement"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE_PRELV"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[title='Biologie']/entry/observation[code/originalText='rtpcr-autre-prelevement']/value/@code"
 * item[=].item[=].item[=].text = "Nature du prélèvement"
@@ -418,13 +423,13 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-specimen-type-rougeole-cisis"
 
-* item[=].item[=].item[+].linkId = "rtpcr-autre-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "rtpcr-autre-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -432,17 +437,17 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "igm-sang"
+* item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SANG"
 * item[=].item[=].text = "IgM : sang"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "igm-sang-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SANG_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "igm-sang-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SANG_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -450,17 +455,17 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "igm-salive"
+* item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SALIVE"
 * item[=].item[=].text = "IgM : salive"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "igm-salive-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SALIVE_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "igm-salive-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SALIVE_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -468,17 +473,17 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "igg-sang"
+* item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG"
 * item[=].item[=].text = "IgG : sang"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "igg-sang-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "igg-sang-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -486,21 +491,21 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-4-cisis"
 
-* item[=].item[=].item[+].linkId = "igg-sang-date-premier-prelevement"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG_DATE_1ER_PRELV"
 * item[=].item[=].item[=].text = "Date du 1er prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[+].linkId = "igg-salive"
+* item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SALIVE"
 * item[=].item[=].text = "IgG : salive"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "igg-salive-date"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SALIVE_DATE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/effectiveTime"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 
-* item[=].item[=].item[+].linkId = "igg-salive-interpretation"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SALIVE_RESULT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='91077-8']/interpretationCode"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -508,11 +513,11 @@ Usage: #definition
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 
-* item[=].item[+].linkId = "envoi-cnr"
+* item[=].item[+].linkId = CMSO_BIO_RG_ENVOI_CNR"
 * item[=].item[=].text = "Envoi de prélèvements au CNR"
 * item[=].item[=].type = #group
 
-* item[=].item[=].item[+].linkId = "cnr-kit-salivaire"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_KIT_SALIVE"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Kit salivaire (Oracol©)"
@@ -521,23 +526,23 @@ Usage: #definition
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 // infobulle
-* item[=].item[=].item[=].item[+].linkId = "cnr-kit-salivaire-definition"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_KIT_SALIVE_DEFINITION"
 * item[=].item[=].item[=].item[=].text = "A compléter par le médecin généraliste."
 * item[=].item[=].item[=].item[=].type = #display
 * item[=].item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[=].item[=].item[=].item[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/questionnaire-item-control#help "Help-Button"
 
-// Date d'envoi Kit salivaire (Oracol©) au CNR si réponse oui à la question "cnr-kit-salivaire"
-* item[=].item[=].item[=].item[+].linkId = "cnr-kit-salivaire-date-envoi"
+// Date d'envoi Kit salivaire (Oracol©) au CNR si réponse oui à la question "CMSO_BIO_RG_ENVOI_KIT_SALIVE"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_KIT_SALIVE_DATE"
 * item[=].item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].item[=].text = "Date d'envoi"
 * item[=].item[=].item[=].item[=].type = #date
-* item[=].item[=].item[=].item[=].enableWhen[+].question = "cnr-kit-salivaire"
+* item[=].item[=].item[=].item[=].enableWhen[+].question = "CMSO_BIO_RG_ENVOI_KIT_SALIVE"
 * item[=].item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[=].item[+].linkId = "cnr-autres-prelevements"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_AUTRE_PRELV"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Autres prélèvements"
@@ -546,23 +551,23 @@ Usage: #definition
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 // infobulle
-* item[=].item[=].item[=].item[+].linkId = "cnr-autres-prelevements-definition"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_AUTRE_DEFINITION"
 * item[=].item[=].item[=].item[=].text = "A compléter par le biologiste ou l’ARS."
 * item[=].item[=].item[=].item[=].type = #display
 * item[=].item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[=].item[=].item[=].item[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/questionnaire-item-control#help "Help-Button"
 
-// Date d'envoi autre prélèvement au CNR si réponse oui à la question "cnr-autres-prelevements"
-* item[=].item[=].item[=].item[+].linkId = "cnr-autres-prelevements-date-envoi"
+// Date d'envoi autre prélèvement au CNR si réponse oui à la question "CMSO_BIO_RG_ENVOI_AUTRE_PRELV"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_AUTRE_PRELV_DATE"
 * item[=].item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].item[=].text = "Date d'envoi"
 * item[=].item[=].item[=].item[=].type = #date
-* item[=].item[=].item[=].item[=].enableWhen[+].question = "cnr-autres-prelevements"
+* item[=].item[=].item[=].item[=].enableWhen[+].question = "CMSO_BIO_RG_ENVOI_AUTRE_PRELV"
 * item[=].item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[=].item[+].linkId = "cnr-souhait-kits"
+* item[=].item[=].item[+].linkId = "CMSO_BIO_RG_DEMANDE_KIT_PRELV"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Souhaitez-vous recevoir des kits pour prélèvements et envois d'échantillons de salive au CNR (recherche d'IgM/PCR) ?"
@@ -571,21 +576,21 @@ Usage: #definition
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[=].item[=].item[+].linkId = "cnr-nombre-kits"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_BIO_RG_DEMANDE_KIT_PRELV_DATE"
 * item[=].item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].item[=].text = "Nombre de kits pour prélèvements souhaité ?"
 * item[=].item[=].item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-429 "Nombre de kits"
 * item[=].item[=].item[=].item[=].type = #integer
-* item[=].item[=].item[=].item[=].enableWhen[+].question = "cnr-souhait-kits"
+* item[=].item[=].item[=].item[=].enableWhen[+].question = "CMSO_BIO_RG_DEMANDE_KIT_PRELV"
 * item[=].item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[+].linkId = "exposition"
+* item[+].linkId = "CMSO_EXPO"
 * item[=].text = "Exposition(s) à risque"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "collectivite-risque"
+* item[=].item[+].linkId = "CMSO_EXPO_COLLECTIVITE_RISQUE_ROUGEOLE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Le cas fréquente-t-il une collectivité accueillant des sujets à risque de rougeole grave ?"
@@ -594,16 +599,16 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-collectivite-sujets-a-risque-rougeole-cisis"
 
-* item[=].item[=].item[+].linkId = "collectivite-risque-autre"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_COLLECTIVITE_RISQUE_ROUGEOLE_PRECISION"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Collectivité : précisez"
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "collectivite-risque"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_COLLECTIVITE_RISQUE_ROUGEOLE"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-092.06.11 "Autre collectivité"
 
-* item[=].item[+].linkId = "sujet-risque-entourage"
+* item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_RISQUE_ROUGEOLE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Présence de sujet à risque de rougeole grave dans l'entourage du cas (femme enceinte, immunodéprimé, nourrisson)"
@@ -612,7 +617,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[+].linkId = "immunoglobulines"
+* item[=].item[+].linkId = "CMSO_EXPO_ADMIN_IMMUNOGLOB"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Administration d'immunoglobulines aux contacts à risque de rougeole grave"
@@ -621,17 +626,17 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[=].item[+].linkId = "immunoglobulines-nombre"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_ADMIN_IMMUNOGLOB_NB"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Nombre de personnes"
 * item[=].item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-425 "Nombre d'admministration d'immunoglobines aux contacts àrisque de rougeole grave"
 * item[=].item[=].item[=].type = #integer
-* item[=].item[=].item[=].enableWhen[+].question = "immunoglobulines"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ADMIN_IMMUNOGLOB"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = "ror-72h"
+* item[=].item[+].linkId = CMSO_EXPO_ADMIN_VACCIN_ROR"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Administration dans les 72 heures suivant le 1er contact du vaccin ROR aux personnes contact"
@@ -640,13 +645,13 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 
-* item[=].item[=].item[+].linkId = "ror-72h-nombre"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_ADMIN_VACCIN_ROR_NB"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Nombre de personnes"
 * item[=].item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-427 "Nombre d'administration dans les 72 heures suivant le 1er contact du vaccin ROR aux personnes contact"
 * item[=].item[=].item[=].type = #integer
-* item[=].item[=].item[=].enableWhen[+].question = "ror-72h"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ADMIN_VACCIN_ROR"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
@@ -654,7 +659,7 @@ Usage: #definition
 * item[=].text = "Lieux et circonstances de l'exposition dans les 7 à 18 jours avant la date de l'éruption"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "sejour-etranger"
+* item[=].item[+].linkId = "CMSO_EXPO_SEJOUR_ETR_AVANT"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Séjour à l'étranger"
@@ -665,18 +670,18 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[=].item[=].item[+].linkId = "sejour-etranger-pays"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_SEJOUR_ETR_AVANT_PAYS"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Pays du séjour"
 * item[=].item[=].item[=].code[+] = http://loinc.org#94651-7 "Pays du voyage [Localisation] Patient"
 * item[=].item[=].item[=].type = #choice
-* item[=].item[=].item[=].enableWhen[+].question = "sejour-etranger"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_SEJOUR_ETR_AVANT"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis"
 
-* item[=].item[+].linkId = "contact-rougeole"
+* item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Contact avec un cas de rougeole"
@@ -686,29 +691,29 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[=].item[=].item[+].linkId = "contact-rougeole-lieu"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE_LIEU"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Lieu du contact"
 * item[=].item[=].item[=].code[+] = http://loinc.org#81267-7 "Contexte d'exposition à la maladie"
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].repeats = true
-* item[=].item[=].item[=].enableWhen[+].question = "contact-rougeole"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_CONTACT_ROUGEOLE"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-lieu-contact-rougeole-cisis"
 
-* item[=].item[=].item[+].linkId = "contact-rougeole-precision"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE_PRECISION"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Précisez"
 // Trouver un code ?
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "contact-rougeole"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_CONTACT_ROUGEOLE"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[+].linkId = "autres-cas-entourage"
+* item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Existence d'autres cas dans l'entourage"
@@ -718,57 +723,57 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[=].item[=].item[+].linkId = "autres-cas-lieu"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS_LIEU"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Lieu"
 * item[=].item[=].item[=].code[+] = http://loinc.org#81267-7 "Contexte d'exposition à la maladie"
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].repeats = true
-* item[=].item[=].item[=].enableWhen[+].question = "autres-cas-entourage"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-lieu-contact-rougeole-cisis"
 
-* item[=].item[=].item[+].linkId = "autres-cas-precision"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS_PRECISION"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Précisez"
 // Trouver un code ?
 * item[=].item[=].item[=].type = #string
-* item[=].item[=].item[=].enableWhen[+].question = "autres-cas-entourage"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 
-* item[=].item[=].item[+].linkId = "autres-cas-sejour-etranger"
+* item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_SEJOUR_ETR_AVANT"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].text = "Notion de séjour à l'étranger pour les autres cas"
 * item[=].item[=].item[=].code[+] = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-430 "Séjour à l’étranger pour les autres cas de rougeole dans l'entourage"
 * item[=].item[=].item[=].type = #choice
-* item[=].item[=].item[=].enableWhen[+].question = "autres-cas-entourage"
+* item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS"
 * item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
-* item[=].item[=].item[=].item[+].linkId = "autres-cas-pays"
+* item[=].item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_SEJOUR_ETR_AVANT_PAYS"
 * item[=].item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].item[=].item[=].text = "Pays du séjour des autres cas"
 * item[=].item[=].item[=].item[=].code[+] = http://loinc.org#94651-7 "Pays du voyage [Localisation] Patient ; Résultat nominal"
 * item[=].item[=].item[=].item[=].type = #choice
-* item[=].item[=].item[=].item[=].enableWhen[+].question = "autres-cas-sejour-etranger"
+* item[=].item[=].item[=].item[=].enableWhen[+].question = "CMSO_EXPO_ENTOURAGE_SEJOUR_ETR_AVANT"
 * item[=].item[=].item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis"
 
-* item[+].linkId = "vaccin-rougeole"
+* item[+].linkId = "CMSO_VAC_RG"
 * item[=].text = "Statut vaccinal Rougeole"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "vaccin-rougeole-nombre-doses"
+* item[=].item[+].linkId = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Nombre total de doses reçues"
@@ -780,48 +785,48 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueString = "3"
 * item[=].item[=].answerOption[+].valueString = "inconnu"
 
-* item[=].item[+].linkId = "vaccin-date-dose-1"
+* item[=].item[+].linkId = "CMSO_VAC_RG_DOSE1_DATE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Date de la 1ère dose"
 // code à trouver ?
 * item[=].item[=].type = #date
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "1"
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "2"
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "3"
 * item[=].item[=].enableBehavior = #any
 
-* item[=].item[+].linkId = "vaccin-date-dose-2"
+* item[=].item[+].linkId = "CMSO_VAC_RG_DOSE2_DATE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Date de la 2ème dose"
 // code à trouver ?
 * item[=].item[=].type = #date
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "2"
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "3"
 * item[=].item[=].enableBehavior = #any
 
-* item[=].item[+].linkId = "vaccin-date-dose-3"
+* item[=].item[+].linkId = "CMSO_VAC_RG_DOSE3_DATE"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Date de la 3ème dose"
 // code à trouver ?
 * item[=].item[=].type = #date
-* item[=].item[=].enableWhen[+].question = "vaccin-rougeole-nombre-doses"
+* item[=].item[=].enableWhen[+].question = "CMSO_VAC_RG_NB_DOSE_RECUES"
 * item[=].item[=].enableWhen[=].operator = #=
 * item[=].item[=].enableWhen[=].answerString = "3"
 
-* item[=].item[+].linkId = "vaccin-source"
+* item[=].item[+].linkId = "CMSO_VAC_RECUEIL_INFO"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 * item[=].item[=].text = "Informations recueillies d'après"
@@ -834,65 +839,65 @@ Usage: #definition
 * item[=].type = #group
 
 // Identifiant RPPS du signalant est récupéré de la CPS (à voir comment) => obligatoire non modifiable
-* item[=].item[+].linkId = "signalant-rpps"
+* item[=].item[+].linkId = "CRPPS_CLINICIEN_PS"
 * item[=].item[=].text = "Numéro RPPS"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // la profession du signalant est récupéré de la CPS (à voir comment) => obligatoire non modifiable
-* item[=].item[+].linkId = "signalant-profession"
+* item[=].item[+].linkId = "CATPRODECL_MSO"
 * item[=].item[=].text = "Profession"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // le nom du signalant est récupéré de la CPS (à voir comment) => obligatoire non modifiable
-* item[=].item[+].linkId = "signalant-nom"
+* item[=].item[+].linkId = "CNOM_DECLARANT_PS"
 * item[=].item[=].text = "Nom"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // le prénom du signalant est récupéré de la CPS (à voir comment) => obligatoire non modifiable
-* item[=].item[+].linkId = "signalant-prenom"
+* item[=].item[+].linkId = "CPRENOMDECL"
 * item[=].item[=].text = "Prénom"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // Adresse du signalant est récupéré de la CPS (à voir comment) => obligatoire 
-* item[=].item[+].linkId = "signalant-adresse"
+* item[=].item[+].linkId = "CDECLARANT_ADRESSE"
 * item[=].item[=].text = "Adresse"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // Code postal du signalant est récupéré de la CPS (à voir comment) => obligatoire
-* item[=].item[+].linkId = "signalant-code-postal"
+* item[=].item[+].linkId = "CCP_DECLARANT_PS"
 * item[=].item[=].text = "Code postal"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // Commune du signalant est récupéré de la CPS (à voir comment) => obligatoire
-* item[=].item[+].linkId = "signalant-commune"
+* item[=].item[+].linkId = "CCOMMUNE_DECLARANT_PS"
 * item[=].item[=].text = "Commune"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // N° FINESS de l'établissement du signalant est récupéré de la CPS (à voir comment)  => obligatoire ? à vérifier pour les libéraux ?
-* item[=].item[+].linkId = "signalant-es-finess"
+* item[=].item[+].linkId = "CIDFINESS"
 * item[=].item[=].text = "N° FINESS de l'établissement"
 * item[=].item[=].type = #string
 
 // Nom de l'établissement du signalant est récupéré de la CPS (à voir comment) => obligatoire ? à vérifier pour les libéraux ?
-* item[=].item[+].linkId = "signalant-es-nom"
+* item[=].item[+].linkId = "CNOMETABDECL"
 * item[=].item[=].text = "Nom de l'établissement"
 * item[=].item[=].type = #string
 
 // Téléphone du signalant => obligatoire
-* item[=].item[+].linkId = "signalant-telephone"
+* item[=].item[+].linkId = "CTELDECL"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
 
 // Courriel du signalant => obligatoire
-* item[=].item[+].linkId = "signalant-courriel"
+* item[=].item[+].linkId = "CMAILDECL"
 * item[=].item[=].text = "Courriel"
 * item[=].item[=].required = true
 * item[=].item[=].type = #string
@@ -902,7 +907,7 @@ Usage: #definition
 * item[=].text = "Biologiste"
 * item[=].type = #group
 
-* item[=].item[+].linkId = "biologiste-rpps"
+* item[=].item[+].linkId = "CRPPS_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/id"
 * item[=].item[=].text = "N° RPPS"
@@ -914,62 +919,62 @@ Usage: #definition
 * item[=].item[=].text = "Profession"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-nom"
+* item[=].item[+].linkId = "CNOM_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/assignedPerson/name/family"
 * item[=].item[=].text = "Nom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-prenom"
+* item[=].item[+].linkId = "CPRENOM_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/assignedPerson/name/given"
 * item[=].item[=].text = "Prénom"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-adresse"
+* item[=].item[+].linkId = "CADRESSE_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/addr"
 * item[=].item[=].text = "Adresse"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-code-postal"
+* item[=].item[+].linkId = "CCP_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/addr"
 * item[=].item[=].text = "Code postal"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-commune"
+* item[=].item[+].linkId = "CCOMMUNE_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/addr"
 * item[=].item[=].text = "Commune"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-es-finess"
+* item[=].item[+].linkId = "CFINESS_ETAB_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/representedOrganization/id"
 * item[=].item[=].text = "N° FINESS du laboratoire"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-es-nom"
+* item[=].item[+].linkId = CETAB_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/representedOrganization/name"
 * item[=].item[=].text = "Nom du laboratoire"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-telephone"
+* item[=].item[+].linkId = "CTEL_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/telecom[starts-with(@value,'tel:')]/@value"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].type = #string
 
-* item[=].item[+].linkId = "biologiste-courriel"
+* item[=].item[+].linkId = "CCOURRIEL_BIOLOGISTE_PS"
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/documentationOf/serviceEvent/performer/assignedEntity/telecom[starts-with(@value,'mailto:')]/@value"
 * item[=].item[=].text = "Courriel"
 * item[=].item[=].type = #string
 
 // date et heure du signalement : calculées (maintenant) et non modifiables
-* item[+].linkId = "date-signalement"
+* item[+].linkId = "CDATE_SIGNALEMENT_PS"
 * item[=].text = "Date de signalement"
 * item[=].type = #dateTime
 * item[=].required = true
