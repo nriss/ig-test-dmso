@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+<html xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml" lang="fr" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Architecture - IG Test DMSO v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2"}
+    h3,h4,h5,h6{--heading-prefix:"2"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a id="hl7-search-lnk" data-no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="assets/images/fhir-logo-www.png"/> </a>
+  </div>
+  <div id="ans-nav" style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; ">
+    <a id="hl7-logo" data-no-external="true" href="https://esante.gouv.fr/"><img height="50" alt="ANS Logo" src="assets/images/logo-ANS.svg"/></a>
+    <a id="hl7-search-lnk" data-no-external="true" href="searchform.html"><img alt="Search FHIR" src="assets/images/search.png"/></a>
+  </div>
+
+  <div id="ig-search">
+ </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">IG Test DMSO</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+
+
+  <img alt="France (la) drapeau" src="../assets/images/fra.svg" height="16" title="France (la)"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li>
+    <a href="architecture.html">Architecture</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Vol. 1 - Etude fonctionnelle
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="spec-fonctionnelle-intro.html">Introduction</a>
+      </li>
+      <li>
+        <a href="spec-fonctionnelle-alimentation.html">Alimentation</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Vol. 2 - Détail des transactions
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="spec-technique-intro.html">Introduction</a>
+      </li>
+      <li>
+        <a href="spec-technique-vue-ensemble.html">Vue d&apos;ensemble</a>
+      </li>
+      <li>
+        <a href="spec-technique-flux-alimentation.html">Flux d&apos;alimentation</a>
+      </li>
+      <li>
+        <a href="spec-technique-flux-consommation.html">Flux de consommation</a>
+      </li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Vol. 3 - Annexes
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="annexe-securite.html">Sécurité</a>
+      </li>
+      <li>
+        <a href="annexe-downloads.html">Téléchargements et usage</a>
+      </li>
+      <li>
+        <a href="annexe-loinc.html">Codification LOINC</a>
+      </li>
+      <li>
+        <a target="_blank" href="http://hl7.org/fhir/R4/index.html">Spécifications FHIR </a>
+      </li>
+      <li>
+        <a target="_blank" href="https://esante.gouv.fr/">Site de l&apos;ANS </a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://interop.esante.gouv.fr/ig/documentation/">Documentation</a>
+  </li>
+  <li>
+    <a href="change-log.html">Historique</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+
+<div style="float: var(--ig-right);padding: 8px 0px;" id="language">
+  <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="drapeau English" src="assets/images/lang-fr.png"/>Français</div>
+  </div>
+  <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
+ 	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="drapeau fr" src="assets/images/lang-fr.png"/>Français</div>
+
+    <div><a href="../en/architecture.html"><img class="flag" src="assets/images/lang-en.png" alt="drapeau en"/>English</a></div>
+
+  </div>
+</div>
+
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Architecture</b></li>
+
+          <span style="float: var(--ig-right);">
+
+            <a href="index.html">&lt; précédent</a> | 
+
+            <a href="#bottom">bas de page</a>
+
+          | <a href="spec-fonctionnelle-intro.html">suivant &gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">IG Test DMSO - version de développement local (intégration continue v0.1.0) construite par les outils de publication FHIR (HL7® FHIR® Standard). Voir le <a href='https://interop.esante.gouv.fr/ig/fhir/dmso/history.html'>répertoire des versions publiées</a></p><!--EndReleaseHeader-->
+  <h2>Architecture</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<style>
+.architecture-flux { text-align: center; }
+.architecture-flux svg { max-width: 100% !important; height: auto !important; display: inline-block; }
+.architecture-flux-bouton { display: block; margin: 0 auto 4px auto; cursor: pointer; }
+.architecture-flux:fullscreen { background: #fff; padding: 20px; overflow: auto; }
+.architecture-flux:-webkit-full-screen { background: #fff; padding: 20px; overflow: auto; }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.architecture-flux').forEach(function (bloc) {
+    if (!(bloc.requestFullscreen || bloc.webkitRequestFullscreen)) { return; }
+    var bouton = document.createElement('button');
+    bouton.type = 'button';
+    bouton.className = 'architecture-flux-bouton btn btn-default btn-sm';
+    bouton.textContent = 'Plein écran (Échap pour quitter)';
+    bouton.addEventListener('click', function () {
+      (bloc.requestFullscreen || bloc.webkitRequestFullscreen).call(bloc);
+    });
+    bloc.parentNode.insertBefore(bouton, bloc);
+  });
+});
+</script>
+
+<div style="background-color: #fff9e6; border-left: 4px solid #ff9800; padding: 10px 15px; margin-bottom: 15px;">
+<b>Page transversale</b> : cette page s'adresse à la fois aux profils métier et aux profils techniques.
+</div>
+
+<h3 id="architecture">Architecture</h3>
+
+<p>Cette page décrit l'architecture envisagée pour la déclaration des maladies à déclaration obligatoire à l'aide des ressources FHIR <code class="language-plaintext highlighter-rouge">Questionnaire</code> et <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> : les personnes concernées, les systèmes d'information (SI), les flux de données, la correspondance avec les acteurs du profil SDC, puis les exigences de sécurité. Elle se termine par un exemple.</p>
+
+<p>Il s'agit d'une <strong>version 0</strong>, destinée à être améliorée au fur et à mesure. Dans cette page :</p>
+
+<ul>
+  <li><strong>Hypothèse v0</strong> : proposition à valider ;</li>
+  <li><strong>À instruire</strong> : question ouverte, à traiter avant de décider ;</li>
+  <li><strong>Perspective d'amélioration</strong> : hors périmètre de la version 0.</li>
+</ul>
+
+<h4 id="flux-de-données-simplifié--hypothèse-fhir-questionnaire-et-questionnaireresponse">Flux de données simplifié : hypothèse FHIR Questionnaire et QuestionnaireResponse</h4>
+
+<p>Vue d'ensemble, de la conception du formulaire jusqu'à la transmission des réponses. Les nuages représentent les perspectives d'amélioration.</p>
+
+<div class="architecture-flux" style="max-width: 100%; overflow-x: auto;">
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="DESCRIPTION" height="482px" preserveAspectRatio="none" style="width:1903px;height:482px;background:#FFFFFF;" version="1.1" viewBox="0 0 1903 482" width="1903px" zoomAndPan="magnify"><title xmlns="">Flux de donn&#xe9;es simplifi&#xe9; : hypoth&#xe8;se FHIR Questionnaire et QuestionnaireResponse (v0)</title><defs xmlns=""><filter height="1" id="b1c1r0mxmaw5mv0" width="1" x="0" y="0"><feFlood flood-color="#FFFFE0" result="flood" /><feComposite in="SourceGraphic" in2="flood" operator="over" /></filter></defs><g xmlns=""><g class="title" data-source-line="2"><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="708.4834" x="589.7583" y="22.9951">Flux de donn&#xe9;es simplifi&#xe9; : hypoth&#xe8;se FHIR Questionnaire et QuestionnaireResponse (v0)</text></g><!--cluster GQ--><g class="cluster" data-qualified-name="GQ" data-source-line="6" id="ent0002"><rect fill="none" height="215" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:1;" width="902.5" x="14" y="207.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="248.1104" x="341.1948" y="222.292">Gestionnaire de questionnaires</text></g><!--cluster DEST--><g class="cluster" data-qualified-name="DEST" data-source-line="18" id="ent0012"><rect fill="none" height="125" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:1;" width="143" x="1754" y="160.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="127.8252" x="1761.5874" y="175.292">Consommateurs</text></g><!--entity PS--><g class="entity" data-qualified-name="PS" data-source-line="12" id="ent0007"><ellipse cx="822.7329" cy="49.7969" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M822.7329,57.7969 L822.7329,84.7969 M809.7329,65.7969 L835.7329,65.7969 M822.7329,84.7969 L809.7329,99.7969 M822.7329,84.7969 L835.7329,99.7969" fill="none" style="stroke:#181818;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129.4658" x="758" y="114.292">M&#xe9;decin d&#xe9;clarant</text></g><!--entity FF--><g class="entity" data-qualified-name="FF" data-source-line="14" id="ent0008"><rect fill="#F1F1F1" height="134.0781" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="222.9385" x="1106" y="100.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144.9014" x="1116" y="123.292">Outil de remplissage</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118.1455" x="1116" y="139.5889">de questionnaire</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84.875" x="1116" y="155.8857">(cr&#xe9;ation de</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171.6572" x="1116" y="172.1826">QuestionnaireResponse)</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="4.4502" x="1116" y="188.4795">&#xa0;</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="202.9385" x="1116" y="204.7764">AuditEvent : logs de cr&#xe9;ation</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126.5537" x="1116" y="221.0732">et d'acc&#xe8;s aux QR</text></g><!--entity AC--><g class="entity" data-qualified-name="AC" data-source-line="15" id="ent0009"><path d="M738.7657,145.2931 C741.7381,139.8086 746.2461,140.1529 749.5709,144.9218 C753.7875,138.7732 759.5699,139.6443 763.1552,145.6286 C765.3186,140.6176 770.468,139.2153 774.2538,143.7404 C777.9803,138.7534 783.0656,137.4384 786.3755,144.1712 C790.5671,138.3487 795.3746,137.9051 799.2207,144.5278 C801.488,138.6107 806.8262,138.2109 810.7298,142.7219 C815.1872,136.6193 820.3322,136.1966 824.4787,143.0517 C829.0821,137.7129 833.3932,137.8072 837.1045,144.0262 C840.3755,138.2412 845.6925,138.7009 848.5685,144.4198 C851.9617,137.83 857.9983,138.0565 860.8995,144.8723 C865.0525,139.5461 869.9017,139.0671 873.8158,145.1429 C875.9148,139.0769 880.6105,138.7921 884.1697,143.7743 C887.4391,138.1322 893.2831,137.8807 896.6185,143.7025 C901.2612,138.1525 907.0869,139.5577 909.6503,145.968 C916.9859,147.1535 918.3233,151.3788 914.1418,157.1786 C919.7638,158.522 922.8811,162.559 918.5545,167.9705 C923.0197,173.9068 921.0426,179.2956 913.3098,179.8437 C918.6318,185.2053 915.4287,190.8621 909.1076,192.294 C906.6918,198.9473 901.8418,198.2888 897.7944,193.9775 C894.505,200.3939 889.3368,200.1181 885.0157,195.134 C881.9541,200.2482 876.6953,200.5771 873.5762,195.1967 C870.0627,202.6982 865.0984,201.8826 860.3989,196.4005 C857.376,203.2462 852.8033,203.9444 847.6872,198.5798 C844.2597,203.8337 840.3953,205.1347 835.7786,199.9345 C833.4509,205.5328 829.3871,206.9685 824.9548,202.1139 C820.2458,208.6538 813.9188,207.363 810.7821,200.4566 C805.6552,204.8887 801.3511,205.0122 798.7053,197.8682 C794.9546,203.3085 791.2953,204.018 787.1874,198.2348 C782.2227,203.1293 778.1352,203.4879 774.4047,196.8651 C769.9223,201.9938 764.5693,201.3971 762.3496,194.5813 C756.6875,200.7001 752.9526,198.4514 749.6342,192.1768 C745.7537,196.6738 740.38,196.924 738.0398,190.5361 C732.3624,187.3127 732.2826,183.3299 736.9781,179.1401 C730.2645,177.3234 729.5283,171.6682 734.3582,167.2978 C728.8134,162.7374 730.6381,157.5653 737.0332,155.7775 C731.7704,151.8914 732.582,147.2878 738.7657,145.2931" fill="#FFFFE0" style="stroke:#181818;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="110.6123" x="744" y="163.792">Autocompl&#xe9;tion</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="157.2676" x="744" y="180.0889">(SMT, Annuaire Sant&#xe9;)</text></g><!--entity DNUM--><g class="entity" data-qualified-name="DNUM" data-source-line="16" id="ent0010"><rect fill="#F1F1F1" height="36.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="63.5791" x="1523" y="225.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43.5791" x="1533" y="248.292">DNUM</text></g><!--entity DMP--><g class="entity" data-qualified-name="DMP" data-source-line="17" id="ent0011"><rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="111.6699" x="1161.5" y="252.7969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="33.8311" x="1171.5" y="275.792">Labo</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="91.6699" x="1171.5" y="292.0889">(&#xe0; confirmer)</text></g><!--entity ED--><g class="entity" data-qualified-name="GQ.ED" data-source-line="7" id="ent0003"><ellipse cx="100.2681" cy="247.7969" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M100.2681,255.7969 L100.2681,282.7969 M87.2681,263.7969 L113.2681,263.7969 M100.2681,282.7969 L87.2681,297.7969 M100.2681,282.7969 L113.2681,297.7969" fill="none" style="stroke:#181818;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156.5361" x="22" y="312.292">&#xc9;diteur de formulaires</text></g><!--entity EI--><g class="entity" data-qualified-name="GQ.EI" data-source-line="8" id="ent0004"><ellipse cx="444.5029" cy="346.7969" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M444.5029,354.7969 L444.5029,381.7969 M431.5029,362.7969 L457.5029,362.7969 M444.5029,381.7969 L431.5029,396.7969 M444.5029,381.7969 L457.5029,396.7969" fill="none" style="stroke:#181818;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158.0059" x="365.5" y="411.292">Expert interop&#xe9;rabilit&#xe9;</text></g><!--entity FD--><g class="entity" data-qualified-name="GQ.FD" data-source-line="9" id="ent0005"><rect fill="#F1F1F1" height="85.1875" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="183.4336" x="353" y="234.7969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.5537" x="363" y="257.792">Outil d'&#xe9;dition</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118.1455" x="363" y="274.0889">de questionnaire</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163.4336" x="363" y="290.3857">(cr&#xe9;ation / modification</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125.7402" x="363" y="306.6826">de Questionnaire)</text></g><!--entity FM--><g class="entity" data-qualified-name="GQ.FM" data-source-line="10" id="ent0006"><path d="M745.5274,255.4775 C748.5346,249.3096 753.2467,248.6743 757.0945,254.6787 C759.8907,249.0948 764.2479,248.6793 767.8551,253.8686 C771.3949,247.7768 775.5669,249.4165 779.0605,253.9174 C782.3092,248.7748 786.1916,248.8003 789.3331,254.0237 C792.3465,248.0409 798.4215,247.7393 802.2913,253.0403 C805.8358,248.0382 809.6712,248.3125 813.2665,252.9826 C816.6031,247.8202 820.4779,247.4247 823.9947,252.7991 C827.003,247.9342 831.6583,248.0766 834.644,252.8243 C837.5914,247.3679 842.705,246.6594 845.7431,252.7371 C849.3427,247.2806 854.1155,247.5478 857.5759,252.8896 C861.5039,248.3796 866.1288,248.906 868.3728,254.6609 C871.489,250.0044 874.8319,249.8784 878.2104,254.3791 C882.0439,248.7222 886.2952,247.4765 890.5954,253.9007 C894.8001,248.5917 898.8618,248.2679 902.4717,254.5121 C908.2836,256.1378 910.1416,261.1978 905.2117,265.5017 C913.7889,266.8636 916.3691,272.0842 910.7318,279.1818 C914.4494,284.3362 913.0511,289.8995 905.985,290.552 C909.9269,296.4222 906.3556,299.909 900.6753,300.7876 C898.1532,306.1917 894.705,306.0334 890.7216,302.3965 C888.7701,308.8249 883.0126,310.5662 878.7839,304.5876 C876.2563,309.3432 872.45,310.3222 868.5243,306.2039 C865.1877,312.0631 861.2631,310.9857 857.7104,306.4282 C855.0187,314.1065 850.2228,313.9568 845.1119,308.8035 C842.2169,314.628 837.3723,313.5212 834.2305,309.0647 C831.6336,314.3102 827.8627,314.3192 824.3691,309.9881 C819.3772,314.3267 815.7032,313.971 812.4162,308.0096 C808.825,312.683 804.6074,311.5231 802.1586,306.7669 C797.885,311.9945 794.1755,311.8109 790.5476,306.0826 C786.6711,311.213 782.4292,311.394 779.3351,305.3009 C776.0074,310.8197 771.5111,309.7658 768.7742,304.7108 C764.0592,310.5866 758.9113,309.1295 756.8295,302.2458 C753.559,306.029 748.6145,306.1406 746.6519,300.7886 C741.1742,298.7827 739.5562,294.7253 744.0492,290.2556 C737.0752,287.3567 736.8705,281.146 743.057,277.2436 C738.7701,273.4133 738.5033,268.2942 744.8209,266.1501 C740.0337,262.725 740.3054,258.2401 745.5274,255.4775" fill="#FFFFE0" style="stroke:#181818;stroke-width:0.5;" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="141.9756" x="751.5" y="273.792">Repo de formulaires</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="76.0566" x="751.5" y="290.0889">versionn&#xe9;s</text></g><!--entity SPF--><g class="entity" data-qualified-name="DEST.SPF" data-source-line="19" id="ent0013"><rect fill="#F1F1F1" height="36.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="45.3818" x="1803" y="187.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="25.3818" x="1813" y="210.292">SPF</text></g><!--entity VSS--><g class="entity" data-qualified-name="DEST.VSS" data-source-line="20" id="ent0014"><rect fill="#F1F1F1" height="36.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="64.8164" x="1793" y="241.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44.8164" x="1803" y="264.292">SI VSS</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0005" data-link-type="dependency" id="lnk15"><polygon fill="#181818" points="352.8812,277.2969,343.8812,273.2969,347.8812,277.2969,343.8812,281.2969,352.8812,277.2969" style="stroke:#181818;stroke-width:1;" /><path d="M179.1051,277.2969 C230.7397,277.2969 292.763,277.2969 346.8812,277.2969" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="62.645" x="234.8452" y="257.3638">option A :</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="134.3354" x="199" y="272.4966">con&#xe7;oit le formulaire</text></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0006" data-link-type="dependency" id="lnk16"><polygon fill="#181818" points="736.2606,277.2969,727.2606,273.2969,731.2606,277.2969,727.2606,281.2969,736.2606,277.2969" style="stroke:#181818;stroke-width:1;" /><path d="M536.0399,277.2969 C596.8841,277.2969 670.5531,277.2969 730.2606,277.2969" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="91.3047" x="587" y="272.3638">Questionnaire</text></g><g class="link" data-entity-1="ent0004" data-entity-2="ent0006" data-link-type="dependency" id="lnk17"><polygon fill="#181818" points="763.3772,308.8632,753.5329,309.1611,758.8717,311.0312,757.0016,316.37,763.3772,308.8632" style="stroke:#181818;stroke-width:1;" /><path d="M523.5307,368.5154 C577.161,361.7845 649.5082,349.9531 711,330.2969 C728.5304,324.6932 741.4232,319.4269 757.9706,311.4648" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="62.6704" x="601.3477" y="295.3638">option B :</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="125.0361" x="570.1648" y="310.4966">r&#xe9;dige directement</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="153.3657" x="556" y="325.6294">le Questionnaire (JSON)</text></g><g class="link" data-entity-1="ent0006" data-entity-2="ent0008" data-link-type="dependency" id="lnk18"><polygon fill="#181818" points="1105.9817,198.2307,1096.2367,196.8046,1101.1668,199.5784,1098.393,204.5085,1105.9817,198.2307" style="stroke:#181818;stroke-width:1;" /><path d="M908.7751,253.4285 C966.5674,237.2526 1037.7207,217.3369 1100.2038,199.848" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="91.3047" x="965.5" y="201.3638">Questionnaire</text></g><g class="link" data-entity-1="ent0009" data-entity-2="ent0008" data-link-type="dependency" id="lnk19"><polygon fill="#181818" points="1105.9659,167.2969,1096.9659,163.2969,1100.9659,167.2969,1096.9659,171.2969,1105.9659,167.2969" style="stroke:#181818;stroke-width:1;" /><path d="M916.1379,167.2969 C972.9837,167.2969 1040.1037,167.2969 1099.9659,167.2969" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="97.1572" x="962.6863" y="147.3638">listes de choix,</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="105.5298" x="958.5" y="162.4966">pr&#xe9;-remplissage</text></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0008" data-link-type="dependency" id="lnk20"><polygon fill="#181818" points="887.2132,89.4887,895.4252,94.9258,892.144,90.3179,896.7519,87.0366,887.2132,89.4887" style="stroke:#181818;stroke-width:1;" /><polygon fill="#181818" points="1105.9444,133.8347,1098.2576,127.6773,1101.1088,132.5631,1096.223,135.4143,1105.9444,133.8347" style="stroke:#181818;stroke-width:1;" /><path d="M893.1301,90.4837 C946.9452,99.5337 1019.9759,112.8535 1088,129.2969 C1093.8793,130.7181 1094.0872,130.7166 1100.1416,132.3088" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="106.2344" x="957.9502" y="64.3638">saisit la r&#xe9;ponse</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="109.6621" x="956.2363" y="79.4966">au questionnaire</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="150.1348" x="936" y="94.6294">(retour : message 200)</text></g><g class="link" data-entity-1="ent0008" data-entity-2="ent0010" data-link-type="dependency" id="lnk21"><polygon fill="#181818" points="1532.3178,225.0442,1527.4132,216.5035,1528.2815,222.0933,1522.6917,222.9616,1532.3178,225.0442" style="stroke:#181818;stroke-width:1;" /><path d="M1329.0274,171.6305 C1383.5391,176.705 1449.3582,187.3252 1505,209.2969 C1514.6306,213.0998 1519.3705,215.5785 1527.4742,221.5031" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="154.3242" x="1349" y="169.3638">QuestionnaireResponse</text></g><g class="link" data-entity-1="ent0011" data-entity-2="ent0010" data-link-type="dependency" id="lnk22"><polygon fill="#181818" points="1522.8925,253.9583,1513.1378,252.5995,1518.087,255.3392,1515.3473,260.2883,1522.8925,253.9583" style="stroke:#181818;stroke-width:1;" /><path d="M1273.6263,278.903 C1331.662,277.641 1425.4635,273.1909 1505,258.2969 C1510.8589,257.1997 1511.2407,257.3065 1517.1259,255.6154" fill="none" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="45.7856" x="1403.1243" y="223.3638">CR-BIO</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="83.2368" x="1384.3987" y="238.4966">CDA via MSS</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="120.0342" x="1366" y="253.6294">HL7 v2 via S/MIME</text></g><g class="link" data-entity-1="ent0010" data-entity-2="ent0014" data-link-type="dependency" id="lnk23"><polygon fill="#181818" points="1792.8272,258.6123,1783.9328,254.3827,1787.8288,258.484,1783.7275,262.3801,1792.8272,258.6123" style="stroke:#181818;stroke-width:1;" /><path d="M1587.0687,247.4636 C1593.0129,248.1581 1599.1925,248.8097 1605,249.2969 C1671.714,254.8929 1744.1182,257.362 1786.8292,258.4584" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="135.897" x="1607" y="244.3638">donn&#xe9;es consolid&#xe9;es</text></g><g class="link" data-entity-1="ent0010" data-entity-2="ent0013" data-link-type="dependency" id="lnk24"><polygon fill="#181818" points="1802.8458,206.7104,1793.5846,203.3593,1797.8584,207.0653,1794.1524,211.3392,1802.8458,206.7104" style="stroke:#181818;stroke-width:1;" /><path d="M1587.2124,234.2888 C1593.0874,232.8007 1599.2053,231.3895 1605,230.2969 C1676.7992,216.7586 1757.3032,209.9514 1796.8609,207.1363" fill="none" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="135.897" x="1607" y="192.3638">donn&#xe9;es consolid&#xe9;es</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103.1367" x="1623.3801" y="207.4966">et anonymis&#xe9;es</text></g><g class="legend" data-source-line="34"><rect fill="#DDDDDD" height="26.2969" rx="7.5" ry="7.5" style="stroke:#000000;stroke-width:1;" width="274.3799" x="1601.6201" y="436.2969" /><text fill="#000000" filter="url(#b1c1r0mxmaw5mv0)" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.4248" x="1615.5205" y="454.292">Nuage</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="196.7041" x="1674.2959" y="454.292">: perspective d'am&#xe9;lioration</text></g></g></svg>
+</div>
+
+<h4 id="diagrammes-des-acteurs-et-des-flux-version-0">Diagrammes des acteurs et des flux (version 0)</h4>
+
+<p>Le flux est détaillé en trois parties : conception, remplissage, puis transmission.</p>
+
+<div class="architecture-flux" style="max-width: 100%; overflow-x: auto;">
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="SEQUENCE" height="277px" preserveAspectRatio="none" style="width:619px;height:277px;background:#FFFFFF;" version="1.1" viewBox="0 0 619 277" width="619px" zoomAndPan="magnify"><title xmlns="">Conception du questionnaire (v0)</title><defs xmlns="" /><g xmlns=""><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="264.5303" x="176.5505" y="27.9951">Conception du questionnaire (v0)</text><g class="participant-lifeline" data-entity-uid="part1" data-qualified-name="ED" id="part1-lifeline"><g><title>.diteur de formulaires</title><rect fill="#000000" fill-opacity="0.00000" height="78.2656" width="8" x="82.2681" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="86" x2="86" y1="118.5938" y2="196.8594" /></g></g><g class="participant-lifeline" data-entity-uid="part2" data-qualified-name="FD" id="part2-lifeline"><g><title>Form Designer</title><rect fill="#000000" fill-opacity="0.00000" height="78.2656" width="8" x="242.5332" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="245.7295" x2="245.7295" y1="118.5938" y2="196.8594" /></g></g><g class="participant-lifeline" data-entity-uid="part3" data-qualified-name="FM" id="part3-lifeline"><g><title>Form Manager</title><rect fill="#000000" fill-opacity="0.00000" height="78.2656" width="8" x="487.9141" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="491.1968" x2="491.1968" y1="118.5938" y2="196.8594" /></g></g><g class="participant participant-head" data-entity-uid="part1" data-qualified-name="ED" id="part1-head"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156.5361" x="5" y="115.292">&#xc9;diteur de formulaires</text><ellipse cx="86.2681" cy="50.7969" fill="#E2E2F0" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M86.2681,58.7969 L86.2681,85.7969 M73.2681,66.7969 L99.2681,66.7969 M86.2681,85.7969 L73.2681,100.7969 M86.2681,85.7969 L99.2681,100.7969" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="participant participant-tail" data-entity-uid="part1" data-qualified-name="ED" id="part1-tail"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156.5361" x="5" y="208.8545">&#xc9;diteur de formulaires</text><ellipse cx="86.2681" cy="220.6563" fill="#E2E2F0" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M86.2681,228.6563 L86.2681,255.6563 M73.2681,236.6563 L99.2681,236.6563 M86.2681,255.6563 L73.2681,270.6563 M86.2681,255.6563 L99.2681,270.6563" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="participant participant-head" data-entity-uid="part2" data-qualified-name="FD" id="part2-head"><rect fill="#E2E2F0" height="62.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="137.6074" x="177.7295" y="54.7031" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="103.168" x="194.9492" y="74.6982">Form Designer</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.5615" x="195.7524" y="90.9951">(outil d'&#xe9;dition</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123.6074" x="184.7295" y="107.292">de questionnaire)</text></g><g class="participant participant-tail" data-entity-uid="part2" data-qualified-name="FD" id="part2-tail"><rect fill="#E2E2F0" height="62.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="137.6074" x="177.7295" y="195.8594" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="103.168" x="194.9492" y="215.8545">Form Designer</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.5615" x="195.7524" y="232.1514">(outil d'&#xe9;dition</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123.6074" x="184.7295" y="248.4482">de questionnaire)</text></g><g class="participant participant-head" data-entity-uid="part3" data-qualified-name="FM" id="part3-head"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="243.4346" x="370.1968" y="71" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.8281" x="441" y="90.9951">Form Manager</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="229.4346" x="377.1968" y="107.292">(repo de formulaires versionn&#xe9;s)</text></g><g class="participant participant-tail" data-entity-uid="part3" data-qualified-name="FM" id="part3-tail"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="243.4346" x="370.1968" y="195.8594" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.8281" x="441" y="215.8545">Form Manager</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="229.4346" x="377.1968" y="232.1514">(repo de formulaires versionn&#xe9;s)</text></g><g class="message" data-entity-1="part1" data-entity-2="part2" id="msg1"><polygon fill="#181818" points="234.5332,145.7266,244.5332,149.7266,234.5332,153.7266,238.5332,149.7266" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="86.2681" x2="240.5332" y1="149.7266" y2="149.7266" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="136.2651" x="93.2681" y="144.6606">Con&#xe7;oit le formulaire</text></g><g class="message" data-entity-1="part2" data-entity-2="part3" id="msg2"><polygon fill="#181818" points="479.9141,174.8594,489.9141,178.8594,479.9141,182.8594,483.9141,178.8594" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="246.5332" x2="485.9141" y1="178.8594" y2="178.8594" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="221.3809" x="253.5332" y="173.7935">Cr&#xe9;e / met &#xe0; jour le Questionnaire</text></g></g></svg>
+</div>
+
+<div class="architecture-flux" style="max-width: 100%; overflow-x: auto;">
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="SEQUENCE" height="538px" preserveAspectRatio="none" style="width:682px;height:538px;background:#FFFFFF;" version="1.1" viewBox="0 0 682 538" width="682px" zoomAndPan="magnify"><title xmlns="">Remplissage du questionnaire (v0)</title><defs xmlns="" /><g xmlns=""><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="275.8916" x="199.4272" y="27.9951">Remplissage du questionnaire (v0)</text><g class="participant-lifeline" data-entity-uid="part1" data-qualified-name="PS" id="part1-lifeline"><g><title>M.decin d.clarant</title><rect fill="#000000" fill-opacity="0.00000" height="339.3281" width="8" x="68.7329" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="72" x2="72" y1="118.5938" y2="457.9219" /></g></g><g class="participant-lifeline" data-entity-uid="part2" data-qualified-name="FF" id="part2-lifeline"><g><title>Form Filler</title><rect fill="#000000" fill-opacity="0.00000" height="339.3281" width="8" x="227.4204" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="230.4658" x2="230.4658" y1="118.5938" y2="457.9219" /></g></g><g class="participant-lifeline" data-entity-uid="part3" data-qualified-name="FM" id="part3-lifeline"><g><title>Form Manager</title><rect fill="#000000" fill-opacity="0.00000" height="339.3281" width="8" x="399.8389" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="403.375" x2="403.375" y1="118.5938" y2="457.9219" /></g></g><g class="participant-lifeline" data-entity-uid="part4" data-qualified-name="ANN" id="part4-lifeline"><g><title>Annuaire Sant.</title><rect fill="#000000" fill-opacity="0.00000" height="339.3281" width="8" x="552.2656" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="555.3027" x2="555.3027" y1="118.5938" y2="457.9219" /></g></g><g class="participant-lifeline" data-entity-uid="part5" data-qualified-name="SMT" id="part5-lifeline"><g><title>SMT</title><rect fill="#000000" fill-opacity="0.00000" height="339.3281" width="8" x="644.9873" y="118.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="648.2285" x2="648.2285" y1="118.5938" y2="457.9219" /></g></g><g class="participant participant-head" data-entity-uid="part1" data-qualified-name="PS" id="part1-head"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129.4658" x="5" y="115.292">M&#xe9;decin d&#xe9;clarant</text><ellipse cx="72.7329" cy="50.7969" fill="#E2E2F0" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M72.7329,58.7969 L72.7329,85.7969 M59.7329,66.7969 L85.7329,66.7969 M72.7329,85.7969 L59.7329,100.7969 M72.7329,85.7969 L85.7329,100.7969" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="participant participant-tail" data-entity-uid="part1" data-qualified-name="PS" id="part1-tail"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129.4658" x="5" y="469.917">M&#xe9;decin d&#xe9;clarant</text><ellipse cx="72.7329" cy="481.7188" fill="#E2E2F0" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;" /><path d="M72.7329,489.7188 L72.7329,516.7188 M59.7329,497.7188 L85.7329,497.7188 M72.7329,516.7188 L59.7329,531.7188 M72.7329,516.7188 L85.7329,531.7188" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="participant participant-head" data-entity-uid="part2" data-qualified-name="FF" id="part2-head"><rect fill="#E2E2F0" height="62.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="161.9092" x="150.4658" y="54.7031" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74.5527" x="194.144" y="74.6982">Form Filler</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="147.9092" x="157.4658" y="90.9951">(outil de remplissage</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123.6074" x="169.6167" y="107.292">de questionnaire)</text></g><g class="participant participant-tail" data-entity-uid="part2" data-qualified-name="FF" id="part2-tail"><rect fill="#E2E2F0" height="62.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="161.9092" x="150.4658" y="456.9219" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74.5527" x="194.144" y="476.917">Form Filler</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="147.9092" x="157.4658" y="493.2139">(outil de remplissage</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123.6074" x="169.6167" y="509.5107">de questionnaire)</text></g><g class="participant participant-head" data-entity-uid="part3" data-qualified-name="FM" id="part3-head"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="162.9277" x="322.375" y="71" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.8281" x="352.9248" y="90.9951">Form Manager</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="148.9277" x="329.375" y="107.292">(repo de formulaires)</text></g><g class="participant participant-tail" data-entity-uid="part3" data-qualified-name="FM" id="part3-tail"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="162.9277" x="322.375" y="456.9219" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.8281" x="352.9248" y="476.917">Form Manager</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="148.9277" x="329.375" y="493.2139">(repo de formulaires)</text></g><g class="participant participant-head" data-entity-uid="part4" data-qualified-name="ANN" id="part4-head"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="121.9258" x="495.3027" y="87.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107.9258" x="502.3027" y="107.292">Annuaire Sant&#xe9;</text></g><g class="participant participant-tail" data-entity-uid="part4" data-qualified-name="ANN" id="part4-tail"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="121.9258" x="495.3027" y="456.9219" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107.9258" x="502.3027" y="476.917">Annuaire Sant&#xe9;</text></g><g class="participant participant-head" data-entity-uid="part5" data-qualified-name="SMT" id="part5-head"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="43.5176" x="627.2285" y="87.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="29.5176" x="634.2285" y="107.292">SMT</text></g><g class="participant participant-tail" data-entity-uid="part5" data-qualified-name="SMT" id="part5-tail"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="43.5176" x="627.2285" y="456.9219" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="29.5176" x="634.2285" y="476.917">SMT</text></g><g class="message" data-entity-1="part1" data-entity-2="part2" id="msg1"><polygon fill="#181818" points="219.4204,145.7266,229.4204,149.7266,219.4204,153.7266,223.4204,149.7266" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="72.7329" x2="225.4204" y1="149.7266" y2="149.7266" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="126.6929" x="79.7329" y="144.6606">Ouvre le formulaire</text></g><g class="message" data-entity-1="part2" data-entity-2="part3" id="msg2"><polygon fill="#181818" points="391.8389,174.8594,401.8389,178.8594,391.8389,182.8594,395.8389,178.8594" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="231.4204" x2="397.8389" y1="178.8594" y2="178.8594" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="121.6655" x="238.4204" y="173.7935">GET Questionnaire</text></g><g class="message" data-entity-1="part3" data-entity-2="part2" id="msg3"><polygon fill="#181818" points="242.4204,203.9922,232.4204,207.9922,242.4204,211.9922,238.4204,207.9922" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;stroke-dasharray:2,2;" x1="236.4204" x2="402.8389" y1="207.9922" y2="207.9922" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="91.3047" x="248.4204" y="202.9263">Questionnaire</text></g><rect fill="#EEEEEE" height="3" style="stroke:#EEEEEE;stroke-width:1;" width="675.7461" x="0" y="236.5586" /><line style="stroke:#000000;stroke-width:1;" x1="0" x2="675.7461" y1="236.5586" y2="236.5586" /><line style="stroke:#000000;stroke-width:1;" x1="0" x2="675.7461" y1="239.5586" y2="239.5586" /><rect fill="#EEEEEE" height="23.1328" style="stroke:#000000;stroke-width:2;" width="351.3398" x="162.2031" y="225.9922" /><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="332.814" x="168.2031" y="242.0591">Pr&#xe9;-remplissage (perspective d'am&#xe9;lioration)</text><g class="message" data-entity-1="part2" data-entity-2="part4" id="msg4"><polygon fill="#181818" points="544.2656,276.2578,554.2656,280.2578,544.2656,284.2578,548.2656,280.2578" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="231.4204" x2="550.2656" y1="280.2578" y2="280.2578" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="229.8804" x="238.4204" y="275.1919">Donn&#xe9;es du professionnel de sant&#xe9;</text></g><g class="message" data-entity-1="part4" data-entity-2="part2" id="msg5"><polygon fill="#181818" points="242.4204,305.3906,232.4204,309.3906,242.4204,313.3906,238.4204,309.3906" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;stroke-dasharray:2,2;" x1="236.4204" x2="555.2656" y1="309.3906" y2="309.3906" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="169.292" x="248.4204" y="304.3247">Donn&#xe9;es du professionnel</text></g><rect fill="#EEEEEE" height="3" style="stroke:#EEEEEE;stroke-width:1;" width="675.7461" x="0" y="337.957" /><line style="stroke:#000000;stroke-width:1;" x1="0" x2="675.7461" y1="337.957" y2="337.957" /><line style="stroke:#000000;stroke-width:1;" x1="0" x2="675.7461" y1="340.957" y2="340.957" /><rect fill="#EEEEEE" height="23.1328" style="stroke:#000000;stroke-width:2;" width="335.8135" x="169.9663" y="327.3906" /><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="317.2876" x="175.9663" y="343.4575">Terminologies (perspective d'am&#xe9;lioration)</text><g class="message" data-entity-1="part2" data-entity-2="part5" id="msg6"><polygon fill="#181818" points="636.9873,377.6563,646.9873,381.6563,636.9873,385.6563,640.9873,381.6563" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="231.4204" x2="642.9873" y1="381.6563" y2="381.6563" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="238.7354" x="238.4204" y="376.5903">ValueSet/$expand (dont communes)</text></g><g class="message" data-entity-1="part5" data-entity-2="part2" id="msg7"><polygon fill="#181818" points="242.4204,406.7891,232.4204,410.7891,242.4204,414.7891,238.4204,410.7891" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;stroke-dasharray:2,2;" x1="236.4204" x2="647.9873" y1="410.7891" y2="410.7891" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="197.939" x="248.4204" y="405.7231">Codes (risque de disponibilit&#xe9;)</text></g><g class="message" data-entity-1="part1" data-entity-2="part2" id="msg8"><polygon fill="#181818" points="219.4204,435.9219,229.4204,439.9219,219.4204,443.9219,223.4204,439.9219" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="72.7329" x2="225.4204" y1="439.9219" y2="439.9219" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="117.4126" x="79.7329" y="434.856">Saisit les donn&#xe9;es</text></g></g></svg>
+</div>
+
+<div class="architecture-flux" style="max-width: 100%; overflow-x: auto;">
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="SEQUENCE" height="405px" preserveAspectRatio="none" style="width:869px;height:405px;background:#FFFFFF;" version="1.1" viewBox="0 0 869 405" width="869px" zoomAndPan="magnify"><title xmlns="">Transmission, archivage et tra&#xe7;abilit&#xe9; (v0)</title><defs xmlns="" /><g xmlns=""><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="336.2051" x="268.3098" y="27.9951">Transmission, archivage et tra&#xe7;abilit&#xe9; (v0)</text><g class="participant-lifeline" data-entity-uid="part1" data-qualified-name="FF" id="part1-lifeline"><g><title>Form Filler</title><rect fill="#000000" fill-opacity="0.00000" height="222.9297" width="8" x="45.2764" y="104.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="49" x2="49" y1="104.5938" y2="327.5234" /></g></g><g class="participant-lifeline" data-entity-uid="part2" data-qualified-name="FRM" id="part2-lifeline"><g><title>Form Response Manager</title><rect fill="#000000" fill-opacity="0.00000" height="222.9297" width="8" x="360.6909" y="104.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="364.6182" x2="364.6182" y1="104.5938" y2="327.5234" /></g></g><g class="participant-lifeline" data-entity-uid="part3" data-qualified-name="FR" id="part3-lifeline"><g><title>Form Receiver</title><rect fill="#000000" fill-opacity="0.00000" height="222.9297" width="8" x="522.5923" y="104.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="525.7637" x2="525.7637" y1="104.5938" y2="327.5234" /></g></g><g class="participant-lifeline" data-entity-uid="part4" data-qualified-name="FA" id="part4-lifeline"><g><title>Form Archiver</title><rect fill="#000000" fill-opacity="0.00000" height="222.9297" width="8" x="715.5479" y="104.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="719.0933" x2="719.0933" y1="104.5938" y2="327.5234" /></g></g><g class="participant-lifeline" data-entity-uid="part5" data-qualified-name="AUD" id="part5-lifeline"><g><title>AuditEvent</title><rect fill="#000000" fill-opacity="0.00000" height="222.9297" width="8" x="823.4136" y="104.5938" /><line style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;" x1="827.0024" x2="827.0024" y1="104.5938" y2="327.5234" /></g></g><g class="participant participant-head" data-entity-uid="part1" data-qualified-name="FF" id="part1-head"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="88.5527" x="5" y="73.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74.5527" x="12" y="93.292">Form Filler</text></g><g class="participant participant-tail" data-entity-uid="part1" data-qualified-name="FF" id="part1-tail"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="88.5527" x="5" y="326.5234" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74.5527" x="12" y="346.5186">Form Filler</text></g><g class="participant participant-head" data-entity-uid="part2" data-qualified-name="FRM" id="part2-head"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="188.1455" x="270.6182" y="73.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="174.1455" x="277.6182" y="93.292">Form Response Manager</text></g><g class="participant participant-tail" data-entity-uid="part2" data-qualified-name="FRM" id="part2-tail"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="188.1455" x="270.6182" y="326.5234" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="174.1455" x="277.6182" y="346.5186">Form Response Manager</text></g><g class="participant participant-head" data-entity-uid="part3" data-qualified-name="FR" id="part3-head"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="115.6572" x="468.7637" y="73.2969" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.6572" x="475.7637" y="93.292">Form Receiver</text></g><g class="participant participant-tail" data-entity-uid="part3" data-qualified-name="FR" id="part3-tail"><rect fill="#E2E2F0" height="30.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="115.6572" x="468.7637" y="326.5234" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.6572" x="475.7637" y="346.5186">Form Receiver</text></g><g class="participant participant-head" data-entity-uid="part4" data-qualified-name="FA" id="part4-head"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="112.9092" x="663.0933" y="57" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.9092" x="670.0933" y="76.9951">Form Archiver</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="82.3867" x="678.3545" y="93.292">(&#xe0; instruire)</text></g><g class="participant participant-tail" data-entity-uid="part4" data-qualified-name="FA" id="part4-tail"><rect fill="#E2E2F0" height="46.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="112.9092" x="663.0933" y="326.5234" /><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.9092" x="670.0933" y="346.5186">Form Archiver</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="82.3867" x="678.3545" y="362.8154">(&#xe0; instruire)</text></g><g class="participant participant-head" data-entity-uid="part5" data-qualified-name="AUD" id="part5-head"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="76.8223" x="786.0024" y="101.292">AuditEvent</text><path d="M809.4136,52.2969 C809.4136,42.2969 827.4136,42.2969 827.4136,42.2969 C827.4136,42.2969 845.4136,42.2969 845.4136,52.2969 L845.4136,78.2969 C845.4136,88.2969 827.4136,88.2969 827.4136,88.2969 C827.4136,88.2969 809.4136,88.2969 809.4136,78.2969 L809.4136,52.2969" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" /><path d="M809.4136,52.2969 C809.4136,62.2969 827.4136,62.2969 827.4136,62.2969 C827.4136,62.2969 845.4136,62.2969 845.4136,52.2969" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="participant participant-tail" data-entity-uid="part5" data-qualified-name="AUD" id="part5-tail"><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="76.8223" x="786.0024" y="339.5186">AuditEvent</text><path d="M809.4136,352.8203 C809.4136,342.8203 827.4136,342.8203 827.4136,342.8203 C827.4136,342.8203 845.4136,342.8203 845.4136,352.8203 L845.4136,378.8203 C845.4136,388.8203 827.4136,388.8203 827.4136,388.8203 C827.4136,388.8203 809.4136,388.8203 809.4136,378.8203 L809.4136,352.8203" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" /><path d="M809.4136,352.8203 C809.4136,362.8203 827.4136,362.8203 827.4136,362.8203 C827.4136,362.8203 845.4136,362.8203 845.4136,352.8203" fill="none" style="stroke:#181818;stroke-width:0.5;" /></g><g class="message" data-entity-1="part1" data-entity-2="part2" id="msg1"><polygon fill="#181818" points="352.6909,131.7266,362.6909,135.7266,352.6909,139.7266,356.6909,135.7266" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="49.2764" x2="358.6909" y1="135.7266" y2="135.7266" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="291.4146" x="56.2764" y="130.6606">Sauvegarde du brouillon (reprise de saisie ?)</text></g><g class="message" data-entity-1="part1" data-entity-2="part1" id="msg2"><line style="stroke:#181818;stroke-width:1;" x1="49.2764" x2="91.2764" y1="164.8594" y2="164.8594" /><line style="stroke:#181818;stroke-width:1;" x1="91.2764" x2="91.2764" y1="164.8594" y2="177.8594" /><line style="stroke:#181818;stroke-width:1;" x1="50.2764" x2="91.2764" y1="177.8594" y2="177.8594" /><polygon fill="#181818" points="60.2764,173.8594,50.2764,177.8594,60.2764,181.8594,56.2764,177.8594" style="stroke:#181818;stroke-width:1;" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="221.8188" x="56.2764" y="159.7935">G&#xe9;n&#xe8;re la QuestionnaireResponse</text></g><g class="message" data-entity-1="part1" data-entity-2="part3" id="msg3"><polygon fill="#181818" points="514.5923,202.9922,524.5923,206.9922,514.5923,210.9922,518.5923,206.9922" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="49.2764" x2="520.5923" y1="206.9922" y2="206.9922" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="192.7212" x="56.2764" y="201.9263">POST QuestionnaireResponse</text></g><g class="message" data-entity-1="part3" data-entity-2="part1" id="msg4"><polygon fill="#181818" points="60.2764,232.125,50.2764,236.125,60.2764,240.125,56.2764,236.125" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;stroke-dasharray:2,2;" x1="54.2764" x2="525.5923" y1="236.125" y2="236.125" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="132.355" x="66.2764" y="231.0591">Accus&#xe9; de r&#xe9;ception</text></g><g class="message" data-entity-1="part3" data-entity-2="part4" id="msg5"><polygon fill="#181818" points="707.5479,261.2578,717.5479,265.2578,707.5479,269.2578,711.5479,265.2578" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="526.5923" x2="713.5479" y1="265.2578" y2="265.2578" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="168.9556" x="533.5923" y="260.1919">Archivage (&#xe9;criture seule)</text></g><g class="message" data-entity-1="part3" data-entity-2="part5" id="msg6"><polygon fill="#181818" points="815.4136,305.5234,825.4136,309.5234,815.4136,313.5234,819.4136,309.5234" style="stroke:#181818;stroke-width:1;" /><line style="stroke:#181818;stroke-width:1;" x1="526.5923" x2="821.4136" y1="309.5234" y2="309.5234" /><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="105.8853" x="533.5923" y="289.3247">Cr&#xe9;e AuditEvent</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="160.748" x="533.5923" y="304.4575">(qui a saisi, quoi, quand)</text></g></g></svg>
+</div>
+
+<h4 id="personas-et-systèmes-dinformation">Personas et systèmes d'information</h4>
+
+<h5 id="personas">Personas</h5>
+
+<p>Deux personas humains interagissent avec le système (hypothèses de la version 0) :</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Persona</th>
+      <th>Description</th>
+      <th>Acteur SDC utilisé</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Éditeur de formulaires</td>
+      <td>Personne qui crée, édite et met à jour les questionnaires (<code class="language-plaintext highlighter-rouge">Questionnaire</code>)</td>
+      <td>SDC Form Designer</td>
+    </tr>
+    <tr>
+      <td>Médecin déclarant</td>
+      <td>Médecin qui remplit les formulaires pour déclarer une maladie à déclaration obligatoire</td>
+      <td>SDC Form Filler</td>
+    </tr>
+  </tbody>
+</table>
+
+<h5 id="systèmes-dinformation">Systèmes d'information</h5>
+
+<p>Trois systèmes d'information sont identifiés (hypothèses de la version 0) :</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Système d'information</th>
+      <th>Description</th>
+      <th>Acteur SDC correspondant</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Repo de formulaires versionnés</td>
+      <td>Dépôt qui stocke et versionne les définitions de formulaires (<code class="language-plaintext highlighter-rouge">Questionnaire</code>)</td>
+      <td>SDC Form Manager</td>
+    </tr>
+    <tr>
+      <td>Outil d'édition de questionnaire</td>
+      <td>Outil utilisé par l'éditeur de formulaires pour créer et modifier les questionnaires (<code class="language-plaintext highlighter-rouge">Questionnaire</code>)</td>
+      <td>SDC Form Designer</td>
+    </tr>
+    <tr>
+      <td>Outil de remplissage de questionnaire</td>
+      <td>Outil qui affiche le formulaire au médecin et crée la <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> à partir de sa saisie. Il produit aussi des logs (<code class="language-plaintext highlighter-rouge">AuditEvent</code>) qui tracent la création et l'accès aux <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code></td>
+      <td>SDC Form Filler</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="acteurs-sdc">Acteurs SDC</h4>
+
+<p>Cet Implementation Guide s'appuie sur le profil <a href="https://hl7.org/fhir/uv/sdc/">SDC (Structured Data Capture)</a> pour la gestion des questionnaires et des réponses.</p>
+
+<p>Les acteurs et leur définition proviennent de la page <a href="https://build.fhir.org/ig/HL7/sdc/en/workflow.html">Basic SDC workflow</a> (version CI-build 4.0.0, non publiée officiellement). La colonne « Rôle dans le DMSO » est une hypothèse de la version 0.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Acteur SDC</th>
+      <th>Définition SDC</th>
+      <th>Rôle dans le DMSO (hypothèse v0)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SDC Form Designer</td>
+      <td>Système responsable de la création et de l'édition des formulaires</td>
+      <td>Outil métier : il doit permettre à l'éditeur de formulaires de créer et d'éditer un formulaire sans compétences techniques</td>
+    </tr>
+    <tr>
+      <td>SDC Form Filler</td>
+      <td>Système responsable de la saisie utilisateur pour produire des formulaires partiellement ou totalement remplis</td>
+      <td>Application de saisie du professionnel de santé, avec remplissage automatique (voir <a href="#remplissage-automatique-du-formulaire">Remplissage automatique du formulaire</a>)</td>
+    </tr>
+    <tr>
+      <td>SDC Form Fill Manager</td>
+      <td>Dépôt d'accès aux définitions de formulaires, pouvant aussi effectuer le pré-remplissage</td>
+      <td>Pas de système distinct : l'accès aux <code class="language-plaintext highlighter-rouge">Questionnaire</code> par l'outil de remplissage est assuré par le repo de formulaires versionnés (même système que le Form Manager)</td>
+    </tr>
+    <tr>
+      <td>SDC Form Manager</td>
+      <td>Dépôt de maintenance des définitions de formulaires (s'appuie sur le Form Fill Manager)</td>
+      <td>Héberge les <code class="language-plaintext highlighter-rouge">Questionnaire</code> du DMSO</td>
+    </tr>
+    <tr>
+      <td>SDC Form Response Manager</td>
+      <td>Dépôt interrogeable pour le stockage et la récupération des formulaires complétés ou partiellement complétés</td>
+      <td>Perspective d'amélioration : sauvegarde de brouillons de <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> et reprise de saisie</td>
+    </tr>
+    <tr>
+      <td>SDC Form Receiver</td>
+      <td>Destination en écriture seule vers laquelle les formulaires sont envoyés pour traitement</td>
+      <td>Reçoit les <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code></td>
+    </tr>
+    <tr>
+      <td>SDC Form Archiver</td>
+      <td>Système en écriture seule chargé d'archiver les formulaires complétés et les travaux en cours</td>
+      <td>À instruire : archivage des <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> reçues</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Trois rôles sont par ailleurs cités par SDC comme <strong>non définis par le guide</strong> :</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Rôle (hors périmètre SDC)</th>
+      <th>Définition SDC</th>
+      <th>Correspondance envisagée dans le DMSO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Clinical or Administrative Data Source</td>
+      <td>Dossier patient ou système similaire qui répond aux requêtes pendant le pré-remplissage</td>
+      <td>Annuaire Santé</td>
+    </tr>
+    <tr>
+      <td>Data Element Source</td>
+      <td>Dépôt de StructureDefinitions ou de CodeSystems pour retrouver définitions d'items ou codes</td>
+      <td>Serveur multi-terminologies (SMT)</td>
+    </tr>
+    <tr>
+      <td>Task Manager</td>
+      <td>Dépôt de <code class="language-plaintext highlighter-rouge">Task</code> représentant les demandes de remplissage d'un formulaire</td>
+      <td>Non utilisé dans la version 0 : le médecin ouvre lui-même le formulaire</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="remplissage-automatique-du-formulaire">Remplissage automatique du formulaire</h4>
+
+<p>Le Form Filler peut pré-remplir certains champs du questionnaire afin de limiter la saisie. Deux sources sont envisagées (perspective d'amélioration) :</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sujet</th>
+      <th>Piste</th>
+      <th>Points à instruire</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Annuaire Santé</td>
+      <td>Pré-remplissage des données du professionnel de santé déclarant à partir de l'Annuaire Santé</td>
+      <td>API à retenir, données à reprendre, authentification du déclarant</td>
+    </tr>
+    <tr>
+      <td>Noms des communes</td>
+      <td>Liste de choix des communes (ValueSet) plutôt qu'une saisie libre</td>
+      <td>Terminologie source à retenir (référentiel des communes), disponibilité via le SMT</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Le téléservice INSi n'est pas utilisé, car PSIG n'y a pas accès.</p>
+
+<h4 id="risque-de-disponibilité-des-services-dautocomplétion">Risque de disponibilité des services d'autocomplétion</h4>
+
+<p>Le risque de disponibilité concerne tous les services nécessaires à l'autocomplétion et au pré-remplissage des champs du questionnaire, notamment :</p>
+
+<ul>
+  <li>le serveur multi-terminologies (SMT) national : <a href="https://smt.esante.gouv.fr/fhir">https://smt.esante.gouv.fr/fhir</a> (listes de choix, noms des communes, validation des codes) ;</li>
+  <li>l'Annuaire Santé (données du professionnel de santé) ;</li>
+  <li>d'autres services à identifier.</li>
+</ul>
+
+<p>Une indisponibilité de l'un de ces services constitue un risque pour le fonctionnement du service. Il faut prévoir un système de cache afin que les données d'autocomplétion (ex. expansions de ValueSets) restent disponibles même en cas d'indisponibilité du service source. Les autres mesures d'atténuation sont à compléter.</p>
+
+<h4 id="sécurité-traçabilité-et-imputabilité">Sécurité, traçabilité et imputabilité</h4>
+
+<p>Trois questions structurent les exigences de sécurité :</p>
+
+<ul>
+  <li><strong>Traçabilité</strong> : les échanges sont tracés au moyen de la ressource <strong>AuditEvent</strong>. Dans l'hypothèse du schéma de transmission, l'<code class="language-plaintext highlighter-rouge">AuditEvent</code> est créé à la réception de la <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> et indique qui a saisi, quoi et quand.</li>
+  <li><strong>Intégrité</strong> : est-ce que la donnée n'a pas été altérée ?</li>
+  <li><strong>Authentification et imputabilité</strong> : qui a saisi la donnée ?</li>
+</ul>
+
+<p>Ces points restent à détailler (version 0).</p>
+
+<h4 id="exemple-de-questionnaireresponse">Exemple de QuestionnaireResponse</h4>
+
+<p>Exemple fictif de <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> produite par le Form Filler à partir du questionnaire de signalement de la rougeole et envoyée au Form Receiver. Les données sont fictives.</p>
+
+<h5 id="définition-dune-question-et-dune-réponse">Définition d'une question et d'une réponse</h5>
+
+<p>Une question est définie dans un <code class="language-plaintext highlighter-rouge">item</code> du <code class="language-plaintext highlighter-rouge">Questionnaire</code> (ici la question « Fièvre &gt; 38,5° C » du questionnaire rougeole). La réponse correspondante est un <code class="language-plaintext highlighter-rouge">item</code> de la <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code> qui reprend le même <code class="language-plaintext highlighter-rouge">linkId</code>.</p>
+
+<p><strong>Définition de la question</strong> (extrait du <code class="language-plaintext highlighter-rouge">Questionnaire</code>) :</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"linkId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fievre"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Fièvre &gt; 38,5° C"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w"> </span><span class="nl">"system"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http://hl7.org/fhir/sid/icd-10"</span><span class="p">,</span><span class="w"> </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"R50.9"</span><span class="p">,</span><span class="w"> </span><span class="nl">"display"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Fièvre, sans précision"</span><span class="w"> </span><span class="p">}</span><span class="w">
+  </span><span class="p">],</span><span class="w">
+  </span><span class="nl">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"choice"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"answerOption"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w"> </span><span class="nl">"valueCoding"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nl">"system"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http://snomed.info/sct"</span><span class="p">,</span><span class="w"> </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"373066001"</span><span class="p">,</span><span class="w"> </span><span class="nl">"display"</span><span class="p">:</span><span class="w"> </span><span class="s2">"oui"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w"> </span><span class="nl">"valueCoding"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nl">"system"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http://snomed.info/sct"</span><span class="p">,</span><span class="w"> </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"373067005"</span><span class="p">,</span><span class="w"> </span><span class="nl">"display"</span><span class="p">:</span><span class="w"> </span><span class="s2">"non"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<p><strong>Définition de la réponse</strong> (extrait de la <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code>) :</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"linkId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fievre"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"answer"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w"> </span><span class="nl">"valueCoding"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nl">"system"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http://snomed.info/sct"</span><span class="p">,</span><span class="w"> </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"373066001"</span><span class="p">,</span><span class="w"> </span><span class="nl">"display"</span><span class="p">:</span><span class="w"> </span><span class="s2">"oui"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<p>La réponse ne reprend que le <code class="language-plaintext highlighter-rouge">linkId</code> et la valeur choisie, parmi les <code class="language-plaintext highlighter-rouge">answerOption</code> proposées par la question. Le texte et le type viennent du <code class="language-plaintext highlighter-rouge">Questionnaire</code>. Les libellés « Yes » et « No » sont ceux des codes LOINC (en anglais).</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:var(--ig-left);">&#xA0;
+
+                <a href="index.html">&lt; précédent</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">haut</a>
+              </td>
+              <td style="text-align:var(--ig-right);">&#xA0;
+
+                <a href="spec-fonctionnelle-intro.html">suivant ></a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d&#39;Oradour-sur-Glane, 75015 Paris</a>.  
+          Le package ans.fhir.fr.dmso#0.1.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Date de génération : 
+  <span title="2026-12-01 17:21:00 +0000">
+    2026-12-01
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+            Liens: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table des matières</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Rapport de QA</a> |
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/fhir/dmso/history.html">Historique des versions</a>
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/documentation">Documentation</a>
+ | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new">New Issue</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  <!-- AJOUT ANS -->
+
+<footer class="footer footer-principal" role="contentinfo">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" height="77" loading="lazy" />
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" height="74" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg class="svg-icon svg-angle-right" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li>
+               -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>
+
