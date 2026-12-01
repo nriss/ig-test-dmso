@@ -121,7 +121,7 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[=].item[+].linkId = "patient-peut-repondre"
 * item[=].item[=].text = "L'état clinique du patient lui permet-il de répondre à l'investigation ?"
@@ -130,7 +130,7 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[+].linkId = "representant-legal"
 * item[=].text = "Représentant légal (obligatoire pour les mineurs)"
@@ -663,7 +663,7 @@ Usage: #definition
 * item[=].item[=].required = true
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[=].item[=].item[+].linkId = "sejour-etranger-pays"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
@@ -684,7 +684,7 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[=].item[=].item[+].linkId = "contact-rougeole-lieu"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
@@ -716,7 +716,7 @@ Usage: #definition
 * item[=].item[=].type = #choice
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[=].item[=].item[+].linkId = "autres-cas-lieu"
 * item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
@@ -751,7 +751,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373066001 "oui"
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
-* item[=].item[=].item[=].answerOption[+].valueCoding = http://loinc.org#LA12688-0 "Don't know"
+* item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 
 * item[=].item[=].item[=].item[+].linkId = "autres-cas-pays"
 * item[=].item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
