@@ -69,12 +69,12 @@ Usage: #definition
 * item[=].item[=].text = "Sexe"
 * item[=].item[=].required = true
 * item[=].item[=].type = #choice
-* item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-v3-AdministrativeGender-cisis
+* item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-v3-AdministrativeGender-cisis"
 // correspondance CDA
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/administrativeGenderCode/@code"
 
-* item[=].item[+].linkId = CMSO_PATIENT_TELEPHONE"
+* item[=].item[+].linkId = "CMSO_PATIENT_TELEPHONE"
 * item[=].item[=].text = "Téléphone"
 * item[=].item[=].type = #string
 // correspondance CDA
