@@ -473,9 +473,6 @@ Usage: #definition
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE_DATE"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
-// correspondance CDA
-* item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code/@code="108194-2"]/effectiveTime"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108194-2']]/effectiveTime"
