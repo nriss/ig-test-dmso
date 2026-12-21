@@ -223,7 +223,7 @@ Usage: #definition
 * item[=].item[=].type = #date
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="81268-5"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='81268-5']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_FIEVRE"
 * item[=].item[=].text = "Fièvre > 38,5° C"
@@ -234,7 +234,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="97066-5"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='97066-5']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_EXANT_MACULO-PAP"
 * item[=].item[=].text = "Exanthème maculo papuleux"
@@ -245,7 +245,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 // il ne faudrait faire apparaître cette question si réponse oui à la question précédente "CMSO_CLINIQUE_EXANT_MACULO-PAP"
 * item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_EXANT_GEN"
@@ -260,7 +260,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_TOUX"
 * item[=].item[=].text = "Toux"
@@ -271,7 +271,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_CONJONCTIVITE"
 * item[=].item[=].text = "Conjonctivite"
@@ -282,7 +282,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_CORYZA"
 * item[=].item[=].text = "Coryza"
@@ -293,7 +293,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_SIGNE_KOPLIK"
 * item[=].item[=].text = "Signe de Köplik"
@@ -304,7 +304,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 * item[=].item[+].linkId = "CMSO_CLINIQUE_FACTEURS_RISQUE"
 * item[=].item[=].text = "Facteurs de risque"
@@ -314,7 +314,7 @@ Usage: #definition
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-facteur-risque-rougeole-cisis"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 // il ne faut faire apparaître cette question que si réponse "GEN-092.01.27" (Autre facteur de risque) dans la question précédente "facteurs de risque"
 * item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_FACTEURS_RISQUE_PRECISION"
@@ -334,7 +334,7 @@ Usage: #definition
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-complication-rougeole-cisis"
 // correspondance CDA : section "75325-1" (clinique) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="75325-1"]]//observation[code[@code="XXXXX-X"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='75325-1']]//observation[code[@code='XXXXX-X']]/value"
 
 // si je sélectionne "B05.8" (Rougeole avec autres complications) dans la question précédente "CMSO_CLINIQUE_FACTEURS_RISQUE" alors je dois pouvoir saisir un texte libre pour préciser
 * item[=].item[=].item[+].linkId = "CMSO_CLINIQUE_COMPLICATIONS_PRECISION"
@@ -353,7 +353,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="77974-4"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='77974-4']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_HOSPITALISATION_DATE"
 * item[=].item[=].item[=].text = "Date d'hospitalisation"
@@ -364,7 +364,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="8656-1"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='8656-1']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_HOSPITALISATION_ETAB"
 * item[=].item[=].item[=].text = "Lieu de l'hospitalisation"
@@ -375,7 +375,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="58237-9"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='58237-9']]/value"
 
 * item[=].item[+].linkId = "CMSO_EVOLUTION_REANIMATION"
 * item[=].item[=].text = "Réanimation"
@@ -386,7 +386,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="95420-6"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='95420-6']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_REANIMATION_DATE"
 * item[=].item[=].item[=].text = "Date"
@@ -397,7 +397,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="95367-9"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='95367-9']]/value"
 
 * item[=].item[+].linkId = "CMSO_EVOLUTION_STATUT_CLINIQUE"
 * item[=].item[=].text = "Statut clinique du patient"
@@ -407,7 +407,7 @@ Usage: #definition
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-evolution-rougeole-cisis"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="11323-3"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='11323-3']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EVOLUTION_DECES_DATE"
 * item[=].item[=].item[=].text = "Date du décès"
@@ -418,7 +418,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#419620001 "décès"
 // correspondance CDA : section "XXXXX-X" (evolution) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="81954-0"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='81954-0']]/value"
 
 * item[+].linkId = "biologie"
 * item[=].text = "Biologie"
@@ -448,7 +448,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="91077-8"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='91077-8']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_ORO_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -457,7 +457,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="91077-8"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='91077-8']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE"
 * item[=].item[=].text = "RT-PCR : Salive"
@@ -478,7 +478,7 @@ Usage: #definition
 * item[=].item[=].item[=].extension[=].valueString = "observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code/@code="108194-2"]/effectiveTime"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108194-2"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108194-2']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_SALIVE_RESULT"
 * item[=].item[=].item[=].text = "Interprétation"
@@ -487,7 +487,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108194-2"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108194-2']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE"
 * item[=].item[=].text = "RT-PCR : autre"
@@ -498,19 +498,16 @@ Usage: #definition
 * item[=].item[=].item[=].code[+] = http://snomed.info/sct#17636008 "prélèvement d'échantillon"
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-specimen-type-rougeole-cisis"
-// correspondance CDA
-* item[=].item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[title='Biologie']/entry/observation[code/originalText='rtpcr-autre-prelevement']/value/@code"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="48508-6"]]/entryRelationship/procedure[templateId/@root="1.2.250.1.213.1.1.3.77"]/participant/participantRole/playingEntity/code"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='48508-6']]/entryRelationship/procedure[templateId[@root='1.2.250.1.213.1.1.3.77']]/participant/participantRole/playingEntity/code"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE_DATE"
 * item[=].item[=].item[=].text = "Date du prélèvement"
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="48508-6"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='48508-6']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_RTPCR_AUTRE_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -519,7 +516,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="48508-6"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='48508-6']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SANG"
 * item[=].item[=].text = "IgM : sang"
@@ -530,7 +527,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="35276-5"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='35276-5']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SANG_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -539,7 +536,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="35276-5"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='35276-5']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SALIVE"
 * item[=].item[=].text = "IgM : salive"
@@ -550,7 +547,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108192-6"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108192-6']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGM_SALIVE_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -559,7 +556,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108192-6"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId/@root='1.2.250.1.213.1.1.3.80'] and code[@code='108192-6']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG"
 * item[=].item[=].text = "IgG : sang"
@@ -570,7 +567,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="35275-7"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='35275-7']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -579,7 +576,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-4-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="35275-7"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='35275-7']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SANG_DATE_1ER_PRELV"
 * item[=].item[=].item[=].text = "Date du 1er prélèvement"
@@ -595,7 +592,7 @@ Usage: #definition
 * item[=].item[=].item[=].type = #date
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108193-4"]]/effectiveTime"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108193-4']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_BIO_RG_IGG_SALIVE_RESULT"
 * item[=].item[=].item[=].text = "Résultat"
@@ -604,7 +601,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
 // correspondance CDA : section "18725-2" (Microbiologie)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="18725-2"]]//observation[templateId/@root="1.2.250.1.213.1.1.3.80" and code[@code="108193-4"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108193-4']]/value"
 
 * item[=].item[+].linkId = "CMSO_BIO_RG_ENVOI_CNR"
 * item[=].item[=].text = "Envoi de prélèvements au CNR"
@@ -683,12 +680,9 @@ Usage: #definition
 * item[=].item[=].repeats = true
 * item[=].item[=].type = #choice
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-collectivite-sujets-a-risque-rougeole-cisis"
-// correspondance CDA
-* item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "observation[templateId/@root='1.2.250.1.213.1.1.3.80' and code/@code='à définir']/value"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_COLLECTIVITE_RISQUE_ROUGEOLE_PRECISION"
 * item[=].item[=].item[=].text = "Collectivité : précisez"
@@ -698,7 +692,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = https://smt.esante.gouv.fr/fhir/CodeSystem/terminologie-cisis#GEN-092.06.11 "Autre collectivité"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_RISQUE_ROUGEOLE"
 * item[=].item[=].text = "Présence de sujet à risque de rougeole grave dans l'entourage du cas (femme enceinte, immunodéprimé, nourrisson)"
@@ -708,7 +702,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_EXPO_ADMIN_IMMUNOGLOB"
 * item[=].item[=].text = "Administration d'immunoglobulines aux contacts à risque de rougeole grave"
@@ -718,7 +712,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_ADMIN_IMMUNOGLOB_NB"
 * item[=].item[=].item[=].text = "Nombre de personnes"
@@ -729,7 +723,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_EXPO_ADMIN_VACCIN_ROR"
 * item[=].item[=].text = "Administration dans les 72 heures suivant le 1er contact du vaccin ROR aux personnes contact"
@@ -739,7 +733,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#373067005 "non"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_ADMIN_VACCIN_ROR_NB"
 * item[=].item[=].item[=].text = "Nombre de personnes"
@@ -750,7 +744,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[+].linkId = "lieux-exposition"
 * item[=].text = "Lieux et circonstances de l'exposition dans les 7 à 18 jours avant la date de l'éruption"
@@ -766,7 +760,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_SEJOUR_ETR_AVANT_PAYS"
 * item[=].item[=].item[=].text = "Pays du séjour"
@@ -778,7 +772,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE"
 * item[=].item[=].text = "Contact avec un cas de rougeole"
@@ -789,7 +783,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE_LIEU"
 * item[=].item[=].item[=].text = "Lieu du contact"
@@ -802,7 +796,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-lieu-contact-rougeole-cisis"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_CONTACT_ROUGEOLE_PRECISION"
 * item[=].item[=].item[=].text = "Précisez"
@@ -813,7 +807,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS"
 * item[=].item[=].text = "Existence d'autres cas dans l'entourage"
@@ -824,7 +818,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS_LIEU"
 * item[=].item[=].item[=].text = "Lieu"
@@ -837,7 +831,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-lieu-contact-rougeole-cisis"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_AUTRES_CAS_PRECISION"
 * item[=].item[=].item[=].text = "Précisez"
@@ -848,7 +842,7 @@ Usage: #definition
 * item[=].item[=].item[=].enableWhen[=].answerCoding = http://snomed.info/sct#373066001 "oui"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_SEJOUR_ETR_AVANT"
 * item[=].item[=].item[=].text = "Notion de séjour à l'étranger pour les autres cas"
@@ -862,7 +856,7 @@ Usage: #definition
 * item[=].item[=].item[=].answerOption[+].valueCoding = http://snomed.info/sct#261665006 "inconnu(e)"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[=].item[=].item[+].linkId = "CMSO_EXPO_ENTOURAGE_SEJOUR_ETR_AVANT_PAYS"
 * item[=].item[=].item[=].item[=].text = "Pays du séjour des autres cas"
@@ -874,7 +868,7 @@ Usage: #definition
 * item[=].item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-hl7-iso3166-1-2-cisis"
 // correspondance CDA : section "XXXXX-X" (exposition) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[+].linkId = "CMSO_VAC_RG"
 * item[=].text = "Statut vaccinal Rougeole"
@@ -891,7 +885,7 @@ Usage: #definition
 * item[=].item[=].answerOption[+].valueString = "inconnu"
 // correspondance CDA : section "XXXXX-X" (vaccinations) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_VAC_RG_DOSE1_DATE"
 * item[=].item[=].text = "Date de la 1ère dose"
@@ -909,7 +903,7 @@ Usage: #definition
 * item[=].item[=].enableBehavior = #any
 // correspondance CDA : section "XXXXX-X" (vaccinations) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_VAC_RG_DOSE2_DATE"
 * item[=].item[=].text = "Date de la 2ème dose"
@@ -924,7 +918,7 @@ Usage: #definition
 * item[=].item[=].enableBehavior = #any
 // correspondance CDA : section "XXXXX-X" (vaccinations) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_VAC_RG_DOSE3_DATE"
 * item[=].item[=].text = "Date de la 3ème dose"
@@ -935,7 +929,7 @@ Usage: #definition
 * item[=].item[=].enableWhen[=].answerString = "3"
 // correspondance CDA : section "XXXXX-X" (vaccinations) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[=].item[+].linkId = "CMSO_VAC_RECUEIL_INFO"
 * item[=].item[=].text = "Informations recueillies d'après"
@@ -944,7 +938,7 @@ Usage: #definition
 * item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-origine-information-vaccin-rougeole-cisis"
 // correspondance CDA : section "XXXXX-X" (vaccinations) (à vérifier)
 * item[=].item[=].extension[+].url = "https://interop.esante.gouv.fr/ig/fhir/dmso/StructureDefinition/questionnaire-item-cda-attribute"
-* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code="XXXXX-X"]]//observation[code[@code="YYYYY-Y"]]/value"
+* item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='XXXXX-X']]//observation[code[@code='YYYYY-Y']]/value"
 
 * item[+].linkId = "signalant"
 * item[=].text = "Signalant"
