@@ -482,7 +482,7 @@ Usage: #definition
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/component/structuredBody/component/section[code[@code='18725-2']]//observation[templateId[@root='1.2.250.1.213.1.1.3.80'] and code[@code='108194-2']]/effectiveTime"
 
 * item[=].item[=].item[+].linkId = "CMSO_RG_BIO_RTPCR_SALIVE_RESULT"
-* item[=].item[=].item[=].text = "Interprétation"
+* item[=].item[=].item[=].text = "Résultat"
 * item[=].item[=].item[=].code[+] = http://loinc.org#108194-2 "Rougeole virus ARN [Présence/Seuil] Salive ; Qualitatif ; PCR amplification de cible"
 * item[=].item[=].item[=].type = #choice
 * item[=].item[=].item[=].answerValueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-mso-resultat-qualitatif-2-cisis"
