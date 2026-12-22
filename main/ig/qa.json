@@ -1,0 +1,20 @@
+{
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/dmso/ImplementationGuide/ans.fhir.fr.dmso",
+  "name" : "DMSO",
+  "title" : "IG Test DMSO",
+  "description" : "IG de test pour le DMSO",
+  "status" : "draft",
+  "package-id" : "ans.fhir.fr.dmso",
+  "ig-ver" : "0.1.0",
+  "date" : "Tue, 22 Dec, 2026 10:14:57 +0000",
+  "dateISO8601" : "2026-12-22T10:14:57+00:00",
+  "errs" : 26,
+  "warnings" : 104,
+  "hints" : 27,
+  "broken-links" : 18,
+  "suppressed-hints" : 6,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 2134657536
+}
