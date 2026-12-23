@@ -173,7 +173,7 @@ Usage: #definition
 * item[=].item[=].extension[=].valueString = "ClinicalDocument/recordTarget/patientRole/patient/guardian/telecom[starts-with(@value,'mailto:')]/@value"
 
 * item[+].linkId = "CMSO_PERSONNE_CONTACT"
-* item[=].text = "Personne de confiance (si l'état clinique du patient ne lui permet pas de répondre à l'investigation de l'ARS)"
+* item[=].text = "Personne à contacter (si l'état clinique du patient ne lui permet pas de répondre à l'investigation de l'ARS)"
 * item[=].type = #group
 
 * item[=].item[+].linkId = "CMSO_PERSONNE_CONTACT_QUALITE"
